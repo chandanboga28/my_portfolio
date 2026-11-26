@@ -1,608 +1,1153 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chandan Boga | Developer &amp; Problem Solver</title>
-    <meta name="description" content="Portfolio of Chandan Boga – 1st Year B.Tech CSE student at Newton School of Technology, Pune. Competitive Programmer, Game Developer, Hacktoberfest Winner.">
-    <meta name="theme-color" content="#F8F6F0">
+    <title>CHANDAN+ | Chandan Boga — Developer &amp; Open-Source Contributor</title>
+    <meta name="description"
+        content="CHANDAN+ streaming portfolio of Chandan Boga – First-Year B.Tech CSE student at Newton School of Technology, Pune. S&amp;AI Open-Source Contributor, Competitive Programmer, and Full-Stack AI Systems Builder.">
+    <meta name="theme-color" content="#0B0B0F">
 
-    <!-- Google Fonts: Space Grotesk (Headings) & Plus Jakarta Sans (Body) -->
+    <!-- Google Fonts: Space Grotesk (Display) & Plus Jakarta Sans (Body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
 
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-    <!-- Ambient background canvas & lighting -->
-    <canvas id="ambient-canvas"></canvas>
-    <div class="ambient-glow glow-gold"></div>
-    <div class="ambient-glow glow-purple"></div>
-    <div class="ambient-glow glow-crimson"></div>
+<body class="stream-theme">
 
-    <!-- MAIN SINGLE-SCREEN WRAPPER -->
-    <main class="single-screen-app" id="app">
+    <!-- ══════════════════════════════════════════════════════════════════
+         SCREEN 1: NETFLIX-INSPIRED PROFILE SELECTION GATE
+    ══════════════════════════════════════════════════════════════════ -->
+    <section id="profileGate" class="profile-gate" aria-label="Profile Selection">
+        <header class="gate-brand-bar">
+            <div class="brand-wordmark" aria-label="CHANDAN Plus">
+                <span class="brand-main">CHANDAN</span><span class="brand-plus">+</span>
+            </div>
+        </header>
 
-        <!-- ══════════════════════════════════════════════════
-             LEFT SIDE: PHOTO SHOWCASE & QUICK CONNECT
-        ══════════════════════════════════════════════════ -->
-        <aside class="left-hero-column">
-            <div class="photo-card-container">
-                
-                <!-- Royal decorative corners -->
-                <div class="corner corner-tl"></div>
-                <div class="corner corner-tr"></div>
-                <div class="corner corner-bl"></div>
-                <div class="corner corner-br"></div>
+        <div class="gate-center-stage">
+            <h1 class="gate-heading">Who's Watching?</h1>
+            <p class="gate-subheading">Select a viewing mode to explore Chandan Boga's portfolio</p>
 
-                <!-- Status Badge -->
-                <div class="availability-pill">
-                    <span class="pulse-indicator"></span>
-                    <span class="pill-text">Open to Opportunities</span>
-                </div>
+            <div class="profile-grid" role="list">
 
-                <!-- Photo Frame & Fallback Placeholder -->
-                <div class="photo-frame" id="photoFrame">
-                    <!-- Photo element -->
-                    <img 
-                        src="photo.jpg" 
-                        alt="Chandan Boga" 
-                        id="userPhoto" 
-                        class="hero-photo"
-                        onerror="handlePhotoError(this)"
-                    >
-
-                    <!-- Elegant Fallback Placeholder when image is missing -->
-                    <div class="photo-placeholder" id="photoPlaceholder">
-                        <div class="placeholder-graphic">
-                            <div class="silhouette-ring">
-                                <svg class="avatar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                                    <circle cx="12" cy="7" r="4"></circle>
-                                </svg>
-                            </div>
-                            <div class="camera-add-badge">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                                    <circle cx="12" cy="13" r="4"></circle>
-                                </svg>
-                            </div>
-                        </div>
-                        <h3 class="placeholder-title">Chandan Boga</h3>
-                        <p class="placeholder-subtitle">Photo Placeholder</p>
-                        <span class="placeholder-tip">Add <code>photo.jpg</code> to project folder</span>
-                    </div>
-
-                    <!-- Inner gradient overlay -->
-                    <div class="frame-vignette"></div>
-
-                    <!-- Quick identity overlay at bottom of photo -->
-                    <div class="photo-caption">
-                        <span class="caption-name">CHANDAN BOGA</span>
-                        <span class="caption-tag">NST Pune &nbsp;·&nbsp; B.Tech CSE</span>
-                    </div>
-                </div>
-
-                <!-- Quick Action & Social Strip -->
-                <div class="left-actions-strip">
-                    <a href="mailto:chandanboga28@gmail.com" class="action-btn email-btn" title="Send Email">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
+                <!-- Profile 1: Recruiter -->
+                <button type="button" class="profile-tile" data-profile="recruiter" aria-label="Select Recruiter profile">
+                    <span class="profile-avatar avatar-recruiter">
+                        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                            <rect x="12" y="22" width="40" height="28" rx="5" stroke="currentColor" stroke-width="3" />
+                            <path d="M24 22V17C24 14.7909 25.7909 13 28 13H36C38.2091 13 40 14.7909 40 17V22"
+                                stroke="currentColor" stroke-width="3" />
+                            <path d="M12 34H52" stroke="currentColor" stroke-width="2.5" />
+                            <circle cx="32" cy="34" r="3.5" fill="currentColor" />
                         </svg>
-                        <span>chandanboga28@gmail.com</span>
-                    </a>
+                    </span>
+                    <span class="profile-name">Recruiter</span>
+                    <span class="profile-hint">Projects &amp; Credentials</span>
+                </button>
 
-                    <div class="social-icons-group">
-                        <a href="https://github.com/chandanboga28" target="_blank" rel="noopener" class="icon-link" aria-label="GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/chandan-boga-0a35b0414/" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                                <rect x="2" y="9" width="4" height="12"></rect>
-                                <circle cx="4" cy="4" r="2"></circle>
-                            </svg>
-                        </a>
-                        <a href="https://www.instagram.com/chandan.xist/" target="_blank" rel="noopener" class="icon-link" aria-label="Instagram">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
+                <!-- Profile 2: Developer -->
+                <button type="button" class="profile-tile" data-profile="developer" aria-label="Select Developer profile">
+                    <span class="profile-avatar avatar-developer">
+                        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                            <rect x="10" y="14" width="44" height="36" rx="6" stroke="currentColor" stroke-width="3" />
+                            <path d="M25 27L18 33L25 39" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M39 27L46 33L39 39" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M34 24L30 42" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                    <span class="profile-name">Developer</span>
+                    <span class="profile-hint">Open Source &amp; Code</span>
+                </button>
+
+                <!-- Profile 3: Creator -->
+                <button type="button" class="profile-tile" data-profile="creator" aria-label="Select Creator profile">
+                    <span class="profile-avatar avatar-creator">
+                        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                            <rect x="10" y="16" width="44" height="32" rx="6" stroke="currentColor" stroke-width="3" />
+                            <polygon points="27,25 41,32 27,39" fill="currentColor" />
+                            <circle cx="48" cy="22" r="2.5" fill="currentColor" />
+                        </svg>
+                    </span>
+                    <span class="profile-name">Creator</span>
+                    <span class="profile-hint">Reels &amp; Tech Explainers</span>
+                </button>
 
             </div>
-        </aside>
+        </div>
+    </section>
 
-        <!-- ══════════════════════════════════════════════════
-             RIGHT SIDE: COMPREHENSIVE DETAILS & BENTO SYSTEM
-        ══════════════════════════════════════════════════ -->
-        <section class="right-details-column">
-            <div class="details-scrollable-inner">
+    <!-- ══════════════════════════════════════════════════════════════════
+         SCREEN 2: HOME (STREAMING PLATFORM INTERFACE)
+    ══════════════════════════════════════════════════════════════════ -->
+    <div id="homeApp" class="home-app hidden">
 
-                <!-- TOP HEADER -->
-                <header class="profile-header">
-                    <div class="eyebrow-line">
-                        <span class="gold-symbol">✦</span>
-                        <span>FIRST YEAR B.TECH CSE &nbsp;·&nbsp; NEWTON SCHOOL OF TECHNOLOGY, PUNE</span>
-                    </div>
+        <!-- TOP STICKY NAVIGATION -->
+        <header class="top-navbar" id="topNavbar">
+            <div class="nav-inner">
+                <div class="nav-left">
+                    <a href="#hero" class="brand-wordmark nav-brand" aria-label="CHANDAN Plus Home">
+                        <span class="brand-main">CHANDAN</span><span class="brand-plus">+</span>
+                    </a>
 
-                    <div class="title-row">
-                        <h1 class="main-name">
-                            <span class="gold-shimmer-text">CHANDAN</span> BOGA
-                        </h1>
-                        <button class="quick-copy-badge" id="copyEmailBtn">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                            </svg>
-                            <span>Copy Email</span>
-                        </button>
-                    </div>
-
-                    <p class="role-tagline">
-                        Developer &nbsp;·&nbsp; Creator &nbsp;·&nbsp; Competitive Programmer &nbsp;·&nbsp; Problem Solver
-                    </p>
-                </header>
-
-                <!-- STATS & METRICS HIGHLIGHTS -->
-                <div class="metrics-row">
-                    <div class="metric-card">
-                        <div class="metric-icon">⚡</div>
-                        <div class="metric-info">
-                            <div class="metric-val">350+</div>
-                            <div class="metric-lbl">CF Problems Solved</div>
-                        </div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-icon">🎯</div>
-                        <div class="metric-info">
-                            <div class="metric-val">900</div>
-                            <div class="metric-lbl">Codeforces Rating</div>
-                        </div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-icon">🥇</div>
-                        <div class="metric-info">
-                            <div class="metric-val">Winner</div>
-                            <div class="metric-lbl">Hacktoberfest Track</div>
-                        </div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-icon">🎓</div>
-                        <div class="metric-info">
-                            <div class="metric-val">991<span class="metric-sub">/1000</span></div>
-                            <div class="metric-lbl">12th Board Score</div>
-                        </div>
-                    </div>
+                    <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+                        <a href="#hero" class="nav-link active">Home</a>
+                        <a href="#row-projects" class="nav-link">Projects</a>
+                        <a href="#row-opensource" class="nav-link">Open Source</a>
+                        <a href="#row-cp" class="nav-link">CP</a>
+                        <a href="#row-academics" class="nav-link">Academics</a>
+                        <a href="#row-contact" class="nav-link">Contact</a>
+                    </nav>
                 </div>
 
-                <!-- NAVIGATION FILTER TABS -->
-                <nav class="filter-tabs" aria-label="Section Filter">
-                    <button class="tab-btn active" data-tab="all">✦ All Details</button>
-                    <button class="tab-btn" data-tab="about">About</button>
-                    <button class="tab-btn" data-tab="skills">Skills</button>
-                    <button class="tab-btn" data-tab="projects">Projects</button>
-                    <button class="tab-btn" data-tab="education">Education</button>
-                    <button class="tab-btn" data-tab="honors">Honors</button>
-                </nav>
+                <div class="nav-right">
+                    <div class="profile-menu-wrap">
+                        <button type="button" class="nav-profile-btn" id="profileMenuBtn" aria-haspopup="true"
+                            aria-expanded="false" aria-controls="profileDropdown">
+                            <span class="mini-avatar" id="navProfileAvatar" aria-hidden="true"></span>
+                            <span class="nav-profile-label" id="navProfileLabel">Recruiter</span>
+                            <svg class="caret-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </button>
 
-                <!-- BENTO GRID CARDS -->
-                <div class="bento-grid" id="bentoGrid">
-
-                    <!-- CARD: ABOUT ME -->
-                    <div class="bento-card bento-about" data-category="about">
-                        <div class="card-head">
-                            <span class="card-badge">Biography</span>
-                            <span class="card-chip">About Me</span>
-                        </div>
-                        <p class="bio-text">
-                            Hey! I'm <strong>Chandan Boga</strong>, a passionate first-year <strong>B.Tech Computer Science &amp; Engineering</strong> student at <strong>Newton School of Technology, Pune</strong>. 
-                            I thrive at the intersection of rigorous algorithmic thinking and creative digital experiences — building everything from competitive programming solutions to engaging indie games.
-                        </p>
-                        <div class="interests-pills">
-                            <span class="pill">⚡ Competitive Programming</span>
-                            <span class="pill">🎮 Game Dev</span>
-                            <span class="pill">🤖 AI / ML</span>
-                            <span class="pill">💡 Creative Problem Solving</span>
+                        <div class="profile-dropdown hidden" id="profileDropdown" role="menu">
+                            <div class="dropdown-header">Switch Viewing Profile</div>
+                            <button type="button" class="dropdown-item" data-switch-profile="recruiter" role="menuitem">
+                                <span class="mini-dot dot-recruiter"></span>
+                                <span>Recruiter</span>
+                            </button>
+                            <button type="button" class="dropdown-item" data-switch-profile="developer" role="menuitem">
+                                <span class="mini-dot dot-developer"></span>
+                                <span>Developer</span>
+                            </button>
+                            <button type="button" class="dropdown-item" data-switch-profile="creator" role="menuitem">
+                                <span class="mini-dot dot-creator"></span>
+                                <span>Creator</span>
+                            </button>
+                            <div class="dropdown-divider"></div>
+                            <button type="button" class="dropdown-item dropdown-gate-btn" id="openProfileGateBtn" role="menuitem">
+                                <span>Manage / Who's Watching?</span>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- CARD: PROJECT 1 — AMENDMENT -->
-                    <div class="bento-card bento-project" data-category="projects">
-                        <div class="card-head">
-                            <span class="card-badge gold-badge">Hacktoberfest Winner</span>
-                            <span class="status-live">Rule-Rewriting Game</span>
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu"
+                        aria-expanded="false" aria-controls="mobileNavDrawer">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Drawer -->
+            <nav class="mobile-nav-drawer hidden" id="mobileNavDrawer" aria-label="Mobile Navigation">
+                <a href="#hero" class="mobile-nav-link">Home</a>
+                <a href="#row-projects" class="mobile-nav-link">Projects</a>
+                <a href="#row-opensource" class="mobile-nav-link">Open Source</a>
+                <a href="#row-cp" class="mobile-nav-link">CP</a>
+                <a href="#row-academics" class="mobile-nav-link">Academics</a>
+                <a href="#row-contact" class="mobile-nav-link">Contact</a>
+                <a href="contributions.html" class="mobile-nav-link mobile-nav-accent">All 10 S&amp;AI PRs →</a>
+            </nav>
+        </header>
+
+        <!-- MAIN STREAMING CONTENT -->
+        <main id="mainContent">
+
+            <!-- ══════════════════════════════════════════════════
+                 HOME HERO SECTION (INTRO + FEATURED: AMENDMENT)
+            ══════════════════════════════════════════════════ -->
+            <section class="hero-banner" id="hero">
+                <div class="hero-backdrop" aria-hidden="true">
+                    <div class="hero-glow hero-glow-red"></div>
+                    <div class="hero-glow hero-glow-blue"></div>
+                    <div class="hero-grid-pattern"></div>
+                </div>
+
+                <div class="hero-container">
+                    <div class="hero-copy-col">
+                        <div class="hero-badges-row">
+                            <span class="stream-badge-red">FEATURED PROFILE</span>
+                            <span class="profile-context-pill" id="heroProfileContext">Viewing as Recruiter</span>
                         </div>
-                        <div class="project-hero">
-                            <div class="project-icon-box">♟️</div>
-                            <div>
-                                <h3 class="proj-title">AMENDMENT</h3>
-                                <p class="proj-subtitle">Self-Modifying Board Game · Powered by Google Gemma</p>
-                            </div>
-                        </div>
-                        <p class="proj-description">
-                            A distinctive strategic board game whose rules rewrite themselves dynamically in real-time as you play. Powered by <strong>Google Gemma AI</strong> to interpret board states and synthesize new game laws on each turn — awarded <strong>1st Place in Hacktoberfest ("Best Use of Gemma")</strong>.
+
+                        <h1 class="hero-title">CHANDAN BOGA</h1>
+                        <p class="hero-degree">
+                            B.Tech Computer Science &amp; Engineering student at <strong>Newton School of Technology, Pune</strong>.
                         </p>
-                        <div class="proj-footer-row">
-                            <div class="tech-tags">
-                                <span class="tech-tag">Google Gemma</span>
-                                <span class="tech-tag">Dynamic Rule AI</span>
-                                <span class="tech-tag">Board Game</span>
-                                <span class="tech-tag">Python</span>
-                            </div>
-                            <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT" target="_blank" rel="noopener" class="proj-github-btn">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                        <p class="hero-intro">
+                            First-year Computer Science undergraduate focused on automated API verification, backend web architecture, algorithmic problem solving in Python and C++, and practical AI integration. Through open-source verification engineering in S&amp;AI-Projects and hackathon builds, I focus on deterministic, testable software and aim to grow into a software and AI systems engineer designing reliable developer tooling and production services.
+                        </p>
+
+                        <div class="hero-cta-row">
+                            <a href="#row-projects" class="btn-stream-primary">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                                </svg>
+                                <span>Explore Projects</span>
+                            </a>
+                            <a href="https://github.com/chandanboga28" target="_blank" rel="noopener" class="btn-stream-secondary">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                     <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
                                 </svg>
                                 <span>GitHub</span>
-                                <span class="link-arrow">↗</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/chandan-boga-0a35b0414/" target="_blank" rel="noopener"
+                                class="btn-stream-secondary">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                                <span>LinkedIn</span>
                             </a>
                         </div>
                     </div>
 
-                    <!-- CARD: PROJECT 2 — TrueLens -->
-                    <div class="bento-card bento-project" data-category="projects">
-                        <div class="card-head">
-                            <span class="card-badge">Computer Vision</span>
-                            <span class="status-pill status-blue">Active Project</span>
-                        </div>
-                        <div class="project-hero">
-                            <div class="project-icon-box">🔍</div>
-                            <div>
-                                <h3 class="proj-title">TrueLens</h3>
-                                <p class="proj-subtitle">AI vs. Real Image Authenticity Verifier</p>
+                    <!-- FEATURED PROJECT SPOTLIGHT: AMENDMENT -->
+                    <aside class="hero-featured-card" aria-label="Featured Project AMENDMENT">
+                        <div class="featured-poster poster-amendment">
+                            <div class="poster-top-tags">
+                                <span class="poster-rank-tag">FEATURED PROJECT</span>
+                                <span class="poster-award-tag">🏆 Hacktoberfest 2026 Winner</span>
                             </div>
-                        </div>
-                        <p class="proj-description">
-                            An intelligent computer vision system engineered to verify and classify whether digital images are authentic real photographs or AI-generated synthetic images, defending digital authenticity.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">AI Detection</span>
-                            <span class="tech-tag">Computer Vision</span>
-                            <span class="tech-tag">Image Verification</span>
-                            <span class="tech-tag">Python</span>
-                        </div>
-                    </div>
-
-                    <!-- CARD: PROJECT 3 — SolveLog -->
-                    <div class="bento-card bento-project" data-category="projects">
-                        <div class="card-head">
-                            <span class="card-badge">Competitive Programming</span>
-                            <span class="status-pill status-purple">In Development</span>
-                        </div>
-                        <div class="project-hero">
-                            <div class="project-icon-box">⚡</div>
-                            <div>
-                                <h3 class="proj-title">SolveLog</h3>
-                                <p class="proj-subtitle">Multi-Platform CP Progress &amp; Analytics Tracker</p>
+                            <div class="poster-visual-center">
+                                <span class="poster-glyph" aria-hidden="true">♟️</span>
+                                <span class="poster-display-word">AMENDMENT</span>
                             </div>
-                        </div>
-                        <p class="proj-description">
-                            A centralized hub designed to automatically log, sync, and visualize competitive programming progress across multiple coding platforms including Codeforces, LeetCode, and CodeChef.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">Multi-Platform Sync</span>
-                            <span class="tech-tag">Codeforces</span>
-                            <span class="tech-tag">LeetCode</span>
-                            <span class="tech-tag">Analytics</span>
-                        </div>
-                    </div>
-
-                    <!-- CARD: TECHNICAL SKILLS & STACK -->
-                    <div class="bento-card bento-skills" data-category="skills">
-                        <div class="card-head">
-                            <span class="card-badge">Capabilities</span>
-                            <span class="card-chip">Tech Stack</span>
-                        </div>
-                        <div class="skills-categorized">
-                            <div class="skill-group">
-                                <span class="group-title">Languages &amp; Core</span>
-                                <div class="skills-chips">
-                                    <span class="s-chip highlight">Python</span>
-                                    <span class="s-chip highlight">C++</span>
-                                    <span class="s-chip">Data Structures</span>
-                                    <span class="s-chip">Algorithms</span>
-                                    <span class="s-chip">SQL</span>
-                                </div>
-                            </div>
-                            <div class="skill-group">
-                                <span class="group-title">Domains &amp; Tools</span>
-                                <div class="skills-chips">
-                                    <span class="s-chip">Competitive Programming</span>
-                                    <span class="s-chip">Game Development</span>
-                                    <span class="s-chip">AI / ML Basics</span>
-                                    <span class="s-chip">Git &amp; GitHub</span>
-                                    <span class="s-chip">VS Code</span>
-                                </div>
-                            </div>
+                            <span class="poster-status-note">Under Improvement · Not Publicly Deployed</span>
                         </div>
 
-                        <!-- Codeforces rating visual indicator -->
-                        <div class="cf-visual-box">
-                            <div class="cf-vis-top">
-                                <span>Codeforces Progress</span>
-                                <span class="cf-score">Rating: 900 · 350+ Solved</span>
+                        <div class="featured-card-body">
+                            <p class="featured-summary">
+                                A self-modifying strategic board game where players rewrite rules in plain English, compiled by a Google Gemma AI "Court" and validated by a deterministic FastAPI engine. Primary code contributor (34 of 44 repository commits).
+                            </p>
+                            <div class="featured-tags-row">
+                                <span class="tag-pill">Python</span>
+                                <span class="tag-pill">FastAPI</span>
+                                <span class="tag-pill">Google Gemma</span>
+                                <span class="tag-pill">React &amp; TS</span>
                             </div>
-                            <div class="cf-meter-track">
-                                <div class="cf-meter-bar" style="width: 72%;"></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- CARD: HONORS & ACHIEVEMENTS -->
-                    <div class="bento-card bento-achieve" data-category="honors">
-                        <div class="card-head">
-                            <span class="card-badge">Recognition</span>
-                            <span class="card-chip">Accomplishments</span>
-                        </div>
-                        <div class="achieve-grid">
-                            <div class="achieve-row highlight-row">
-                                <div class="achieve-trophy">🏆</div>
-                                <div class="achieve-content">
-                                    <div class="achieve-title">Hacktoberfest Winner · 1st Place</div>
-                                    <div class="achieve-desc">Special Track: <em>"Best Use of Gemma"</em>. Built an innovative open-source solution integrating Google's Gemma model.</div>
-                                </div>
-                            </div>
-                            <div class="achieve-row">
-                                <div class="achieve-trophy">⚡</div>
-                                <div class="achieve-content">
-                                    <div class="achieve-title">Codeforces Competitor</div>
-                                    <div class="achieve-desc">Solved 350+ algorithmic challenges with a peak rating of 900.</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- CARD: EDUCATION TIMELINE -->
-                    <div class="bento-card bento-education" data-category="education">
-                        <div class="card-head">
-                            <span class="card-badge">Academics</span>
-                            <span class="card-chip">Education Journey</span>
-                        </div>
-                        <div class="timeline-tree">
-                            
-                            <div class="tree-item active-node">
-                                <div class="tree-marker"></div>
-                                <div class="tree-content">
-                                    <div class="tree-meta">
-                                        <span class="tree-institution">Newton School of Technology</span>
-                                        <span class="tree-badge current-badge">2026 – Present</span>
-                                    </div>
-                                    <div class="tree-degree">B.Tech in Computer Science &amp; Engineering</div>
-                                    <div class="tree-loc">📍 Pune, Maharashtra</div>
-                                </div>
-                            </div>
-
-                            <div class="tree-item">
-                                <div class="tree-marker"></div>
-                                <div class="tree-content">
-                                    <div class="tree-meta">
-                                        <span class="tree-institution">Ignite Junior College</span>
-                                        <span class="tree-badge score-badge">991 / 1000</span>
-                                    </div>
-                                    <div class="tree-degree">Senior Secondary (12th Board) · 2026</div>
-                                    <div class="tree-loc">📍 Telangana</div>
-                                </div>
-                            </div>
-
-                            <div class="tree-item">
-                                <div class="tree-marker"></div>
-                                <div class="tree-content">
-                                    <div class="tree-meta">
-                                        <span class="tree-institution">Ushodaya High School</span>
-                                        <span class="tree-badge score-badge">CGPA 9.8 / 10</span>
-                                    </div>
-                                    <div class="tree-degree">Secondary Education (10th Board) · 2024</div>
-                                    <div class="tree-loc">📍 Outstanding Academic Record</div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <!-- CARD: CONNECT & EMAIL REQUEST BOX -->
-                    <div class="bento-card bento-contact bento-span-2" data-category="about">
-                        <div class="card-head">
-                            <span class="card-badge">Contact &amp; Inquiries</span>
-                            <span class="card-chip">chandanboga28@gmail.com</span>
-                        </div>
-                        <p class="contact-lead">
-                            Have a project idea, collaboration, or question? Enter your details below to send a direct request to my email:
-                        </p>
-                        
-                        <form class="contact-box-form" id="contactForm">
-                            <div class="form-grid-2">
-                                <div class="input-field-wrap">
-                                    <label for="senderName" class="field-label">Your Name</label>
-                                    <input type="text" id="senderName" class="custom-input" placeholder="e.g. Alex Smith" required>
-                                </div>
-                                <div class="input-field-wrap">
-                                    <label for="senderEmail" class="field-label">Your Email</label>
-                                    <input type="email" id="senderEmail" class="custom-input" placeholder="alex@example.com" required>
-                                </div>
-                            </div>
-                            <div class="input-field-wrap">
-                                <label for="senderSubject" class="field-label">Subject</label>
-                                <input type="text" id="senderSubject" class="custom-input" placeholder="Project collaboration / Question / Opportunity" required>
-                            </div>
-                            <div class="input-field-wrap">
-                                <label for="senderMsg" class="field-label">Message</label>
-                                <textarea id="senderMsg" class="custom-textarea" rows="3" placeholder="Describe your inquiry or details..." required></textarea>
-                            </div>
-                            <div class="form-submit-row">
-                                <button type="submit" class="submit-email-request-btn" id="sendBtn">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <line x1="22" y1="2" x2="11" y2="13"></line>
-                                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                                    </svg>
-                                    <span>Send Request to Chandan</span>
+                            <div class="featured-actions-row">
+                                <button type="button" class="btn-card-info" data-open-project="amendment">
+                                    <span>More Info</span>
                                 </button>
-                                <a href="mailto:chandanboga28@gmail.com" class="direct-mail-chip">
-                                    <span>Direct Email: <strong>chandanboga28@gmail.com</strong></span>
+                                <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT" target="_blank" rel="noopener"
+                                    class="btn-card-link">
+                                    <span>GitHub ↗</span>
                                 </a>
                             </div>
-                        </form>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- ══════════════════════════════════════════════════
+                 NETFLIX-STYLE CONTENT ROWS
+            ══════════════════════════════════════════════════ -->
+            <div class="rows-stack">
+
+                <!-- ROW 1: TRENDING PROJECTS -->
+                <section class="content-row" id="row-projects" aria-labelledby="heading-projects">
+                    <div class="row-header">
+                        <div class="row-title-group">
+                            <h2 class="row-title" id="heading-projects">Trending Projects</h2>
+                            <span class="row-badge hidden-badge" data-highlight-for="recruiter developer">Featured Selection</span>
+                        </div>
+                        <div class="row-scroll-controls">
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-projects" data-dir="-1" aria-label="Scroll Trending Projects left">‹</button>
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-projects" data-dir="1" aria-label="Scroll Trending Projects right">›</button>
+                        </div>
                     </div>
 
-                </div>
+                    <div class="row-track" id="track-projects">
 
-                <!-- SLEEK FOOTER -->
-                <footer class="single-screen-footer">
-                    <span>✦ Chandan Boga &nbsp;·&nbsp; Portfolio</span>
-                    <span class="footer-center">Pune, India &nbsp;·&nbsp; All rights reserved</span>
-                    <span class="footer-status"><span class="tiny-dot"></span> Ready to build</span>
-                </footer>
+                        <!-- 1. AMENDMENT -->
+                        <article class="stream-card project-stream-card">
+                            <div class="card-landscape-thumb poster-amendment">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-index">#1</span>
+                                    <span class="thumb-pill pill-red">Hacktoberfest 2026 Winner</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-icon" aria-hidden="true">♟️</span>
+                                    <span class="thumb-name">AMENDMENT</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>Under Improvement · Not Publicly Deployed</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">AMENDMENT — Self-Modifying Board Game</h3>
+                                <p class="card-desc">
+                                    Team project integrating React/TS with a FastAPI engine and Google Gemma AI Court. Built the rule compiler, schema contracts, timer, and points tracking (34 of 44 commits).
+                                </p>
+                                <div class="card-tags">
+                                    <span class="tag-pill">Python</span>
+                                    <span class="tag-pill">FastAPI</span>
+                                    <span class="tag-pill">Google Gemma</span>
+                                    <span class="tag-pill">React &amp; TS</span>
+                                </div>
+                                <div class="card-footer-actions">
+                                    <button type="button" class="btn-card-info" data-open-project="amendment">More Info</button>
+                                    <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT" target="_blank" rel="noopener" class="btn-card-link">GitHub ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 2. SwapStudy -->
+                        <article class="stream-card project-stream-card">
+                            <div class="card-landscape-thumb poster-swapstudy">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-index">#2</span>
+                                    <span class="thumb-pill pill-purple">CoNSTruct 2.0 Hackathon</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-icon" aria-hidden="true">🎓</span>
+                                    <span class="thumb-name">SwapStudy</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>MVP Stage · 5-Member Team · Not Deployed</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">SwapStudy — Student Skill Exchange</h3>
+                                <p class="card-desc">
+                                    Five-member hackathon MVP built with Next.js 16 and Supabase. Students teach peers to earn escrow-protected credits for learning. Led repo integration (18 commits).
+                                </p>
+                                <div class="card-tags">
+                                    <span class="tag-pill">Next.js 16</span>
+                                    <span class="tag-pill">TypeScript</span>
+                                    <span class="tag-pill">Supabase</span>
+                                    <span class="tag-pill">Tailwind v4</span>
+                                </div>
+                                <div class="card-footer-actions">
+                                    <button type="button" class="btn-card-info" data-open-project="swapstudy">More Info</button>
+                                    <a href="https://github.com/chandanboga28/SwapStudy" target="_blank" rel="noopener" class="btn-card-link">GitHub ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 3. TrueLens -->
+                        <article class="stream-card project-stream-card">
+                            <div class="card-landscape-thumb poster-truelens">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-index">#3</span>
+                                    <span class="thumb-pill pill-blue">NST Vanguards (Pre-NST)</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-icon" aria-hidden="true">🔍</span>
+                                    <span class="thumb-name">TrueLens</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>Live Deployment · Multi-Layer Forensics</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">TrueLens — AI &amp; Media Authenticity Verifier</h3>
+                                <p class="card-desc">
+                                    Node.js/Express + React forensic pipeline running EXIF, C2PA provenance, Sightengine AI scoring, and Gemini explanations in parallel with PDF report export (31 commits).
+                                </p>
+                                <div class="card-tags">
+                                    <span class="tag-pill">React &amp; Vite</span>
+                                    <span class="tag-pill">Node &amp; Express</span>
+                                    <span class="tag-pill">C2PA</span>
+                                    <span class="tag-pill">Gemini API</span>
+                                </div>
+                                <div class="card-footer-actions">
+                                    <button type="button" class="btn-card-info" data-open-project="truelens">More Info</button>
+                                    <a href="https://true-lens-navy.vercel.app/" target="_blank" rel="noopener" class="btn-card-link btn-live-link">Live Demo ↗</a>
+                                    <a href="https://github.com/chandanboga28/TrueLens" target="_blank" rel="noopener" class="btn-card-link">GitHub ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- ROW 2: OPEN SOURCE CONTRIBUTIONS -->
+                <section class="content-row" id="row-opensource" aria-labelledby="heading-opensource">
+                    <div class="row-header">
+                        <div class="row-title-group">
+                            <h2 class="row-title" id="heading-opensource">Open Source Contributions</h2>
+                            <span class="row-badge hidden-badge" data-highlight-for="developer">10 Verified PRs</span>
+                        </div>
+                        <div class="row-header-actions">
+                            <a href="contributions.html" class="row-see-all-link">View All 10 PRs →</a>
+                            <div class="row-scroll-controls">
+                                <button type="button" class="scroll-arrow-btn" data-scroll-target="track-opensource" data-dir="-1" aria-label="Scroll Open Source left">‹</button>
+                                <button type="button" class="scroll-arrow-btn" data-scroll-target="track-opensource" data-dir="1" aria-label="Scroll Open Source right">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row-track" id="track-opensource">
+
+                        <!-- Main Public APIs Hub Card -->
+                        <article class="stream-card oss-stream-card">
+                            <div class="card-landscape-thumb poster-oss">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-pill pill-emerald">10 PRs · All Open</span>
+                                    <span class="thumb-pill pill-dark">S&amp;AI Project</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-icon" aria-hidden="true">🔀</span>
+                                    <span class="thumb-name">Public APIs</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>S-AI-Projects/public-apis</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">S-AI-Projects / public-apis</h3>
+                                <p class="card-desc">
+                                    Contributed to Public APIs, an open-source project, as part of an S&amp;AI project — submitting 10 pull requests (#61, #62, #64–#71) for Python verification tools and metadata checks.
+                                </p>
+                                <div class="card-footer-actions">
+                                    <a href="contributions.html" class="btn-stream-primary btn-compact">Open Contributions Page →</a>
+                                    <a href="https://github.com/S-AI-Projects/public-apis" target="_blank" rel="noopener" class="btn-card-link">Repo ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Theme 1 Card -->
+                        <article class="stream-card oss-stream-card">
+                            <div class="card-landscape-thumb poster-oss-sub">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-pill pill-dark">R02-T021 · R02-T022 · R02-T023</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-name-sm">Parsers, Redirects &amp; Duplicate Detection</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>PRs #61, #62, #64 · Status: Open</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">URL Parsing &amp; Redirect Verification</h3>
+                                <p class="card-desc">
+                                    Built Currency Exchange parser, Data Validation redirect checker, and Personality duplicate detection with offline self-test fixtures and verified metadata updates.
+                                </p>
+                                <div class="card-footer-actions">
+                                    <a href="contributions.html" class="btn-card-info">Inspect PRs #61, #62, #64 →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Theme 2 Card -->
+                        <article class="stream-card oss-stream-card">
+                            <div class="card-landscape-thumb poster-oss-sub">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-pill pill-dark">R02-T024 – R02-T026 · R02-T029</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-name-sm">Category &amp; Access Metadata Audits</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>PRs #65, #66, #67, #70 · Status: Open</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Schema, Auth &amp; CORS Verification</h3>
+                                <p class="card-desc">
+                                    Audited Email, Social, Development, and Documents &amp; Productivity APIs against official docs and live HTTP headers (correcting Airtable, Userstack, and 24 Pull Requests).
+                                </p>
+                                <div class="card-footer-actions">
+                                    <a href="contributions.html" class="btn-card-info">Inspect PRs #65–#67, #70 →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Theme 3 Card -->
+                        <article class="stream-card oss-stream-card">
+                            <div class="card-landscape-thumb poster-oss-sub">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-pill pill-dark">R02-T027 · R02-T028 · R02-T030</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-name-sm">Failure Classification &amp; Maintenance</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>PRs #68, #69, #71 · Status: Open</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Resilient Checkers &amp; Formatting</h3>
+                                <p class="card-desc">
+                                    Added ML failure classification, News formatting checks (Chronicling America HTTPS fix), and a repeatable Animals maintenance pass with manual-confirmation safeguards.
+                                </p>
+                                <div class="card-footer-actions">
+                                    <a href="contributions.html" class="btn-card-info">Inspect PRs #68, #69, #71 →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- ROW 3: COMPETITIVE PROGRAMMING & VERIFIED SKILLS -->
+                <section class="content-row" id="row-cp" aria-labelledby="heading-cp">
+                    <div class="row-header">
+                        <div class="row-title-group">
+                            <h2 class="row-title" id="heading-cp">Competitive Programming &amp; Technical Stack</h2>
+                            <span class="row-badge hidden-badge" data-highlight-for="developer">Verified Code Links</span>
+                        </div>
+                        <div class="row-scroll-controls">
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-cp" data-dir="-1" aria-label="Scroll Competitive Programming left">‹</button>
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-cp" data-dir="1" aria-label="Scroll Competitive Programming right">›</button>
+                        </div>
+                    </div>
+
+                    <div class="row-track" id="track-cp">
+
+                        <!-- Codeforces Card -->
+                        <article class="stream-card cp-stream-card">
+                            <div class="card-landscape-thumb poster-cp">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-pill pill-emerald">Active · 2026 – Present</span>
+                                    <span class="thumb-pill pill-dark">Codeforces</span>
+                                </div>
+                                <div class="cp-metrics-hero">
+                                    <div class="cp-stat-box">
+                                        <span class="cp-stat-val">954</span>
+                                        <span class="cp-stat-lbl">Peak Rating</span>
+                                    </div>
+                                    <div class="cp-stat-box">
+                                        <span class="cp-stat-val">350+</span>
+                                        <span class="cp-stat-lbl">Problems Solved</span>
+                                    </div>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>Handle: chandanboga28</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Codeforces Profile</h3>
+                                <p class="card-desc">
+                                    Consistent algorithmic problem solving in C++ and Python covering data structures, greedy algorithms, binary search, and graph fundamentals.
+                                </p>
+                                <div class="card-footer-actions">
+                                    <a href="https://codeforces.com/profile/chandanboga28" target="_blank" rel="noopener" class="btn-card-link btn-live-link">Verify on Codeforces ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Skill Group 1: Languages & Frameworks -->
+                        <article class="stream-card cp-stream-card">
+                            <div class="card-body card-body-tall">
+                                <span class="card-eyebrow">VERIFIED STACK · CLICKABLE EVIDENCE</span>
+                                <h3 class="card-title">Languages &amp; Backend Frameworks</h3>
+                                <p class="card-desc">Every listed skill links directly to supporting repository code or pull requests.</p>
+                                <div class="linked-skills-wrap">
+                                    <a href="https://github.com/S-AI-Projects/public-apis/pull/71" target="_blank" rel="noopener" class="skill-link-chip">Python ↗</a>
+                                    <a href="https://github.com/chandanboga28/SwapStudy" target="_blank" rel="noopener" class="skill-link-chip">TypeScript &amp; JS ↗</a>
+                                    <a href="https://codeforces.com/profile/chandanboga28" target="_blank" rel="noopener" class="skill-link-chip">C++ ↗</a>
+                                    <a href="https://github.com/chandanboga28/my_portfolio" target="_blank" rel="noopener" class="skill-link-chip">HTML5 &amp; CSS3 ↗</a>
+                                    <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT/blob/main/backend/app.py" target="_blank" rel="noopener" class="skill-link-chip">FastAPI &amp; Pydantic ↗</a>
+                                    <a href="https://github.com/chandanboga28/TrueLens/blob/main/backend%203/app.js" target="_blank" rel="noopener" class="skill-link-chip">Node.js &amp; Express ↗</a>
+                                    <a href="https://github.com/chandanboga28/SwapStudy" target="_blank" rel="noopener" class="skill-link-chip">Next.js &amp; React ↗</a>
+                                    <a href="https://github.com/chandanboga28/SwapStudy/tree/main/supabase" target="_blank" rel="noopener" class="skill-link-chip">Supabase Auth &amp; Migrations ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Skill Group 2: AI, Forensics & Testing -->
+                        <article class="stream-card cp-stream-card">
+                            <div class="card-body card-body-tall">
+                                <span class="card-eyebrow">AI &amp; VERIFICATION ENGINEERING</span>
+                                <h3 class="card-title">AI Integration, Forensics &amp; QA</h3>
+                                <p class="card-desc">Backed by AMENDMENT, TrueLens, Codeforces, and S&amp;AI-Projects PR verification suites.</p>
+                                <div class="linked-skills-wrap">
+                                    <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT/tree/main/backend/court" target="_blank" rel="noopener" class="skill-link-chip">Google Gemma &amp; Ollama ↗</a>
+                                    <a href="https://github.com/chandanboga28/TrueLens/blob/main/backend%203/services/geminiService.js" target="_blank" rel="noopener" class="skill-link-chip">Google Gemini API ↗</a>
+                                    <a href="https://github.com/chandanboga28/TrueLens/blob/main/backend%203/services/forensicPipeline.js" target="_blank" rel="noopener" class="skill-link-chip">C2PA &amp; Image Forensics ↗</a>
+                                    <a href="https://github.com/S-AI-Projects/public-apis/pull/66" target="_blank" rel="noopener" class="skill-link-chip">API Schema Verification ↗</a>
+                                    <a href="https://github.com/S-AI-Projects/public-apis/pull/62" target="_blank" rel="noopener" class="skill-link-chip">HTTP &amp; Redirect Auditing ↗</a>
+                                    <a href="https://github.com/S-AI-Projects/public-apis/pull/68" target="_blank" rel="noopener" class="skill-link-chip">Offline Fixture Testing ↗</a>
+                                    <a href="https://codeforces.com/profile/chandanboga28" target="_blank" rel="noopener" class="skill-link-chip">Data Structures &amp; Algorithms ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- ROW 4: ACADEMIC JOURNEY (EDUCATION, ACHIEVEMENTS & HACKATHONS) -->
+                <section class="content-row" id="row-academics" aria-labelledby="heading-academics">
+                    <div class="row-header">
+                        <div class="row-title-group">
+                            <h2 class="row-title" id="heading-academics">Academic Journey</h2>
+                            <span class="row-badge hidden-badge" data-highlight-for="recruiter">Education &amp; Honors</span>
+                        </div>
+                        <div class="row-scroll-controls">
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-academics" data-dir="-1" aria-label="Scroll Academic Journey left">‹</button>
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-academics" data-dir="1" aria-label="Scroll Academic Journey right">›</button>
+                        </div>
+                    </div>
+
+                    <div class="row-track" id="track-academics">
+
+                        <!-- Education 1: NST -->
+                        <article class="stream-card academic-stream-card">
+                            <div class="card-body card-body-tall">
+                                <div class="acad-top-meta">
+                                    <span class="card-eyebrow">EDUCATION · CURRENT</span>
+                                    <span class="thumb-pill pill-emerald">2026 – Present</span>
+                                </div>
+                                <h3 class="card-title">Newton School of Technology, Pune</h3>
+                                <p class="card-subtitle">B.Tech in Computer Science &amp; Engineering (First Year)</p>
+                                <p class="card-desc">
+                                    Undergraduate coursework and applied software engineering in algorithms, backend development, open-source tooling, and AI systems. Expected graduation date: to be confirmed.
+                                </p>
+                            </div>
+                        </article>
+
+                        <!-- Education 2: 12th & 10th -->
+                        <article class="stream-card academic-stream-card">
+                            <div class="card-body card-body-tall">
+                                <div class="acad-top-meta">
+                                    <span class="card-eyebrow">SCHOOLING &amp; MERIT</span>
+                                    <span class="thumb-pill pill-dark">2024 – 2026</span>
+                                </div>
+                                <h3 class="card-title">Ignite Junior College &amp; Ushodaya High School</h3>
+                                <p class="card-subtitle">Telangana · Academic Distinction</p>
+                                <div class="acad-records-list">
+                                    <div class="acad-record-row">
+                                        <strong>Senior Secondary (12th Board, 2026)</strong>
+                                        <span>Ignite Junior College · <strong>991 / 1000</strong></span>
+                                    </div>
+                                    <div class="acad-record-row">
+                                        <strong>Secondary Education (10th Board, 2024)</strong>
+                                        <span>Ushodaya High School · <strong>CGPA 9.8 / 10</strong></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Achievement: Hacktoberfest 2026 -->
+                        <article class="stream-card academic-stream-card">
+                            <div class="card-body card-body-tall">
+                                <div class="acad-top-meta">
+                                    <span class="card-eyebrow">ACHIEVEMENT · AWARD</span>
+                                    <span class="thumb-pill pill-red">October 2026</span>
+                                </div>
+                                <h3 class="card-title">🏆 Hacktoberfest 2026 — 1st Place</h3>
+                                <p class="card-subtitle">Special Track: "Best Use of Gemma"</p>
+                                <p class="card-desc">
+                                    Awarded 1st Place for team project <strong>AMENDMENT</strong> integrating Google Gemma AI. Prize-presentation photo and LinkedIn verification link pending addition.
+                                </p>
+                                <div class="card-footer-actions">
+                                    <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT" target="_blank" rel="noopener" class="btn-card-link">Project Repo ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Hackathons Participation -->
+                        <article class="stream-card academic-stream-card">
+                            <div class="card-body card-body-tall">
+                                <div class="acad-top-meta">
+                                    <span class="card-eyebrow">HACKATHON PARTICIPATION</span>
+                                    <span class="thumb-pill pill-purple">3 Builds</span>
+                                </div>
+                                <h3 class="card-title">Hackathons &amp; Rapid Prototyping</h3>
+                                <div class="acad-records-list">
+                                    <div class="acad-record-row">
+                                        <strong>Hacktoberfest 2026</strong>
+                                        <span>AMENDMENT · 1st Place ("Best Use of Gemma")</span>
+                                    </div>
+                                    <div class="acad-record-row">
+                                        <strong>CoNSTruct 2.0 — Replit Hackathon</strong>
+                                        <span>SwapStudy · 5-Member Team MVP</span>
+                                    </div>
+                                    <div class="acad-record-row">
+                                        <strong>NST Vanguards Hackathon (Pre-NST)</strong>
+                                        <span>TrueLens · Live Media Forensics App</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- ROW 5: FROM MY CONTENT STUDIO -->
+                <section class="content-row" id="row-creator" aria-labelledby="heading-creator">
+                    <div class="row-header">
+                        <div class="row-title-group">
+                            <h2 class="row-title" id="heading-creator">From My Content Studio</h2>
+                            <span class="row-badge hidden-badge" data-highlight-for="creator">Creator Spotlight</span>
+                        </div>
+                        <div class="row-scroll-controls">
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-creator" data-dir="-1" aria-label="Scroll Content Studio left">‹</button>
+                            <button type="button" class="scroll-arrow-btn" data-scroll-target="track-creator" data-dir="1" aria-label="Scroll Content Studio right">›</button>
+                        </div>
+                    </div>
+
+                    <div class="row-track" id="track-creator">
+
+                        <!-- Main Content Studio Card -->
+                        <article class="stream-card creator-stream-card">
+                            <div class="card-landscape-thumb poster-creator">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-pill pill-amber">Instagram Reels</span>
+                                    <span class="thumb-pill pill-dark">@usual.suspects_._</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-icon" aria-hidden="true">🎬</span>
+                                    <span class="thumb-name-sm">Tech &amp; CSE Educational Content</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>Collaborative Account · Chandan &amp; Sathwik</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">@usual.suspects_._ — Co-Created with Sathwik</h3>
+                                <p class="card-desc">
+                                    Collaborative Instagram content-creation account run with my friend Sathwik, focused on short-form technology and Computer Science &amp; Engineering (CSE) explainer reels.
+                                </p>
+                                <div class="card-footer-actions">
+                                    <a href="https://www.instagram.com/usual.suspects_._/?hl=en" target="_blank" rel="noopener" class="btn-stream-primary btn-compact">Instagram Profile ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Series & Focus Card -->
+                        <article class="stream-card creator-stream-card">
+                            <div class="card-body card-body-tall">
+                                <span class="card-eyebrow">CONTENT FOCUS AREAS</span>
+                                <h3 class="card-title">Technology &amp; CSE Explainer Reels</h3>
+                                <p class="card-desc">
+                                    Breaking down Computer Science &amp; Engineering topics and technology concepts into concise, accessible short-form educational videos.
+                                </p>
+                                <div class="card-tags">
+                                    <span class="tag-pill">CSE Concepts</span>
+                                    <span class="tag-pill">Technology Explainers</span>
+                                    <span class="tag-pill">Educational Reels</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Craft & Production Card -->
+                        <article class="stream-card creator-stream-card">
+                            <div class="card-body card-body-tall">
+                                <span class="card-eyebrow">PRODUCTION &amp; CRAFT</span>
+                                <h3 class="card-title">Scripting, Editing &amp; Visual Storytelling</h3>
+                                <p class="card-desc">
+                                    Collaborative creative involvement across scripting, video editing, and visual storytelling on @usual.suspects_._.
+                                </p>
+                                <div class="card-tags">
+                                    <span class="tag-pill">Scripting</span>
+                                    <span class="tag-pill">Video Editing</span>
+                                    <span class="tag-pill">Visual Storytelling</span>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- ══════════════════════════════════════════════════
+                     CONTACT SECTION
+                ══════════════════════════════════════════════════ -->
+                <section class="contact-section" id="row-contact" aria-labelledby="heading-contact">
+                    <div class="contact-panel">
+                        <div class="contact-info-col">
+                            <span class="card-eyebrow">DIRECT CONNECT</span>
+                            <h2 class="row-title" id="heading-contact">Get In Touch</h2>
+                            <p class="contact-subtext">
+                                Open to software engineering internships, open-source collaboration, hackathons, and technical conversations.
+                            </p>
+
+                            <div class="contact-action-links">
+                                <button type="button" class="contact-pill-btn" id="copyEmailBtn">
+                                    <span>📋</span>
+                                    <span>Copy: chandanboga28@gmail.com</span>
+                                </button>
+                                <a href="mailto:chandanboga28@gmail.com" class="contact-pill-btn">
+                                    <span>✉️</span>
+                                    <span>chandanboga28@gmail.com</span>
+                                </a>
+                                <a href="https://github.com/chandanboga28" target="_blank" rel="noopener" class="contact-pill-btn">
+                                    <span>💻</span>
+                                    <span>GitHub ↗</span>
+                                </a>
+                                <a href="https://www.linkedin.com/in/chandan-boga-0a35b0414/" target="_blank" rel="noopener" class="contact-pill-btn">
+                                    <span>🔗</span>
+                                    <span>LinkedIn ↗</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <form class="contact-form-dark" id="contactForm">
+                            <div class="form-row-2">
+                                <div class="input-group">
+                                    <label for="senderName">Your Name</label>
+                                    <input type="text" id="senderName" placeholder="e.g. Alex Smith" required>
+                                </div>
+                                <div class="input-group">
+                                    <label for="senderEmail">Your Email</label>
+                                    <input type="email" id="senderEmail" placeholder="alex@example.com" required>
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label for="senderSubject">Subject</label>
+                                <input type="text" id="senderSubject" placeholder="Opportunity / Collaboration / Question" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="senderMsg">Message</label>
+                                <textarea id="senderMsg" rows="3" placeholder="Describe your inquiry..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn-stream-primary">Send Email Request</button>
+                        </form>
+                    </div>
+                </section>
 
             </div>
-        </section>
+        </main>
 
-    </main>
-
-    <!-- TOAST NOTIFICATION CONTAINER -->
-    <div id="toast" class="toast">
-        <svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="20 6 9 17 4 12"></polyline>
-        </svg>
-        <span id="toastMsg">Copied to clipboard!</span>
+        <!-- FOOTER -->
+        <footer class="stream-footer">
+            <span>CHANDAN+ &nbsp;·&nbsp; Chandan Boga</span>
+            <span>Pune, India &nbsp;·&nbsp; Built with Vanilla HTML, CSS &amp; JS</span>
+            <a href="contributions.html" class="footer-oss-link">Open Source Contributions (10 PRs) →</a>
+        </footer>
     </div>
 
-    <!-- MAIN SCRIPT -->
+    <!-- PROJECT DETAIL MODAL (Preserves Complete Rubric Project Documentation) -->
+    <div id="projectModal" class="detail-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-card">
+            <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close project details">✕</button>
+            <div class="modal-header-banner" id="modalBanner">
+                <span class="thumb-pill pill-red" id="modalBadge"></span>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-subtitle" id="modalSubtitle"></p>
+            </div>
+            <div class="modal-body-grid" id="modalBodyGrid"></div>
+            <div class="modal-footer-links" id="modalFooterLinks"></div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="stream-toast" role="status" aria-live="polite">
+        <span id="toastMsg">Copied!</span>
+    </div>
+
     <script>
-        /* ── Image Fallback Handler ── */
-        function handlePhotoError(img) {
-            img.style.display = 'none';
-            const placeholder = document.getElementById('photoPlaceholder');
-            if (placeholder) {
-                placeholder.classList.add('visible');
+        /* ══════════════════════════════════════════════════
+           PROFILE SELECTION & SESSION STATE
+        ══════════════════════════════════════════════════ */
+        const PROFILE_STORAGE_KEY = 'chandanPlusProfile';
+        const PROFILES = {
+            recruiter: {
+                label: 'Recruiter',
+                context: 'Viewing as Recruiter · Highlighting Featured Projects & Academics',
+                dotClass: 'avatar-recruiter',
+                svg: `<svg viewBox="0 0 64 64" fill="none"><rect x="12" y="22" width="40" height="28" rx="5" stroke="currentColor" stroke-width="4"/><path d="M24 22V17C24 14.8 25.8 13 28 13H36C38.2 13 40 14.8 40 17V22" stroke="currentColor" stroke-width="4"/></svg>`
+            },
+            developer: {
+                label: 'Developer',
+                context: 'Viewing as Developer · Highlighting Open Source PRs, CP & Stack',
+                dotClass: 'avatar-developer',
+                svg: `<svg viewBox="0 0 64 64" fill="none"><path d="M24 22L14 32L24 42" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 22L50 32L40 42" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+            },
+            creator: {
+                label: 'Creator',
+                context: 'Viewing as Creator · Highlighting Content Studio & Creative Builds',
+                dotClass: 'avatar-creator',
+                svg: `<svg viewBox="0 0 64 64" fill="none"><polygon points="24,18 48,32 24,46" fill="currentColor"/></svg>`
             }
+        };
+
+        const profileGate = document.getElementById('profileGate');
+        const homeApp = document.getElementById('homeApp');
+        const navProfileAvatar = document.getElementById('navProfileAvatar');
+        const navProfileLabel = document.getElementById('navProfileLabel');
+        const heroProfileContext = document.getElementById('heroProfileContext');
+        const profileMenuBtn = document.getElementById('profileMenuBtn');
+        const profileDropdown = document.getElementById('profileDropdown');
+
+        function applyProfile(profileKey, persist = true) {
+            const key = PROFILES[profileKey] ? profileKey : 'recruiter';
+            const meta = PROFILES[key];
+
+            if (persist) {
+                sessionStorage.setItem(PROFILE_STORAGE_KEY, key);
+            }
+
+            document.body.setAttribute('data-active-profile', key);
+            navProfileAvatar.className = `mini-avatar ${meta.dotClass}`;
+            navProfileAvatar.innerHTML = meta.svg;
+            navProfileLabel.textContent = meta.label;
+            heroProfileContext.textContent = meta.context;
+
+            // Highlight matching row badges subtly without removing any content
+            document.querySelectorAll('.row-badge[data-highlight-for]').forEach(badge => {
+                const targets = badge.getAttribute('data-highlight-for').split(' ');
+                badge.classList.toggle('hidden-badge', !targets.includes(key));
+            });
+
+            profileGate.classList.add('hidden');
+            homeApp.classList.remove('hidden');
+            closeProfileDropdown();
         }
 
-        /* ── Ambient Floating Particles ── */
-        const canvas = document.getElementById('ambient-canvas');
-        const ctx = canvas.getContext('2d');
-        let W = canvas.width = window.innerWidth;
-        let H = canvas.height = window.innerHeight;
+        function showProfileGate() {
+            closeProfileDropdown();
+            homeApp.classList.add('hidden');
+            profileGate.classList.remove('hidden');
+            const firstTile = profileGate.querySelector('.profile-tile');
+            if (firstTile) firstTile.focus();
+        }
 
-        window.addEventListener('resize', () => {
-            W = canvas.width = window.innerWidth;
-            H = canvas.height = window.innerHeight;
+        // Initial routing: allow direct hash navigation or existing sessionStorage without trapping user
+        (function initSession() {
+            const saved = sessionStorage.getItem(PROFILE_STORAGE_KEY);
+            const hasDirectHash = Boolean(window.location.hash && window.location.hash !== '#');
+            if (saved && PROFILES[saved]) {
+                applyProfile(saved, false);
+            } else if (hasDirectHash) {
+                applyProfile('recruiter', false);
+            }
+        })();
+
+        document.querySelectorAll('.profile-tile[data-profile]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                applyProfile(btn.getAttribute('data-profile'), true);
+                window.scrollTo({ top: 0, behavior: 'auto' });
+            });
         });
 
-        const PARTICLE_COLORS = ['#B88628', '#D4AF37', '#9E731F', '#CCA042'];
-        const particles = Array.from({ length: 55 }, () => createParticle(true));
-
-        function createParticle(isInitial) {
-            return {
-                x: Math.random() * W,
-                y: isInitial ? Math.random() * H : H + 10,
-                radius: Math.random() * 1.5 + 0.4,
-                vy: Math.random() * 0.45 + 0.15,
-                vx: (Math.random() - 0.5) * 0.2,
-                opacity: Math.random() * 0.6 + 0.15,
-                color: PARTICLE_COLORS[Math.floor(Math.random() * PARTICLE_COLORS.length)],
-                life: 0,
-                maxLife: Math.random() * 260 + 100
-            };
+        /* ── Navbar Profile Dropdown & Mobile Drawer ── */
+        function closeProfileDropdown() {
+            profileDropdown.classList.add('hidden');
+            profileMenuBtn.setAttribute('aria-expanded', 'false');
         }
 
-        function renderParticles() {
-            ctx.clearRect(0, 0, W, H);
-            particles.forEach((p, idx) => {
-                p.y -= p.vy;
-                p.x += p.vx;
-                p.life++;
-                const fade = Math.sin((p.life / p.maxLife) * Math.PI);
-                ctx.globalAlpha = Math.max(0, p.opacity * fade);
-                ctx.fillStyle = p.color;
-                ctx.beginPath();
-                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-                ctx.fill();
+        profileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const isOpen = !profileDropdown.classList.contains('hidden');
+            if (isOpen) {
+                closeProfileDropdown();
+            } else {
+                profileDropdown.classList.remove('hidden');
+                profileMenuBtn.setAttribute('aria-expanded', 'true');
+            }
+        });
 
-                if (p.life >= p.maxLife || p.y < -15) {
-                    particles[idx] = createParticle(false);
+        document.querySelectorAll('[data-switch-profile]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                applyProfile(btn.getAttribute('data-switch-profile'), true);
+            });
+        });
+
+        document.getElementById('openProfileGateBtn').addEventListener('click', showProfileGate);
+
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.profile-menu-wrap')) {
+                closeProfileDropdown();
+            }
+        });
+
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileNavDrawer = document.getElementById('mobileNavDrawer');
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileNavDrawer.classList.contains('hidden');
+            mobileNavDrawer.classList.toggle('hidden', isOpen);
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+
+        mobileNavDrawer.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNavDrawer.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        /* ── Horizontal Row Scroll Arrows ── */
+        document.querySelectorAll('.scroll-arrow-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const track = document.getElementById(btn.getAttribute('data-scroll-target'));
+                const dir = Number(btn.getAttribute('data-dir')) || 1;
+                if (track) {
+                    const step = Math.max(320, track.clientWidth * 0.72);
+                    track.scrollBy({
+                        left: dir * step,
+                        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+                    });
                 }
             });
-            ctx.globalAlpha = 1;
-            requestAnimationFrame(renderParticles);
+        });
+
+        /* ══════════════════════════════════════════════════
+           PROJECT DETAIL MODAL (FULL VERIFIED SPECS)
+        ══════════════════════════════════════════════════ */
+        const PROJECT_SPECS = {
+            amendment: {
+                badge: 'Hacktoberfest 2026 Winner · Under Improvement (Not Deployed)',
+                title: 'AMENDMENT',
+                subtitle: 'Self-Modifying Strategic Board Game · Award-Winning Team Project',
+                blocks: [
+                    { label: '1. Problem Statement', text: 'Conventional digital and tabletop board games enforce fixed rulebooks, limiting emergent strategy and preventing players from rewriting gameplay mechanics mid-match.' },
+                    { label: '2. Solution & Game Concept', text: 'A self-modifying turn-based board game where players propose new game laws in plain English, compiled by an AI "Court" into enforceable rules that alter scoring and board triggers.' },
+                    { label: '3. Architecture', text: 'React + TypeScript client communicating via REST (/court/compile, state & turn endpoints) with a FastAPI server. A deterministic engine (backend/engine/) validates and executes rules against strict JSON contracts (docs/contracts.md) so the Gemma LLM Court (backend/court/) never directly mutates state.' },
+                    { label: '4. Technology Stack', text: 'Python, FastAPI, Pydantic, JSON Schema, Google Gemma / Ollama, React 19, TypeScript, Vite, Pytest & Vitest.' },
+                    { label: '5. My Individual Contribution', text: 'Primary code contributor (34 of 44 repository commits): built the natural-language amendment compiler and Gemma/Ollama availability checks (backend/court/), integrated FastAPI endpoints with rulebook schema validation, aligned structured JSON contracts, added points-history reason tracking, hybrid presets, rule-adding timer, and removed an exposed key from .env.example (PR #2).' },
+                    { label: '6. Team Contribution', text: 'Developed as a team project (sarveshchawan1000-gif/AMENDMENT): teammate sarveshchawan1000-gif (10 commits) initialized the repository, built initial frontend UI scaffolding, and added deployment helper scripts and API URL normalization.' }
+                ],
+                links: [
+                    { label: 'GitHub Repository ↗', url: 'https://github.com/sarveshchawan1000-gif/AMENDMENT', primary: true }
+                ]
+            },
+            swapstudy: {
+                badge: 'CoNSTruct 2.0 — Replit Hackathon · MVP Stage (Not Deployed)',
+                title: 'SwapStudy',
+                subtitle: 'Credit-Based Peer-to-Peer Student Skill-Sharing Platform · 5-Member Team',
+                blocks: [
+                    { label: '1. Problem Statement', text: 'University students often struggle to afford private tutoring for technical and creative subjects, while informal peer help lacks structured scheduling, accountability, or fair reciprocity.' },
+                    { label: '2. Solution', text: 'A peer-to-peer student skill exchange where teaching an hour earns 1–3 platform credits—held in escrow during booking and released upon session completion and peer review—allowing every student to act as both teacher and learner.' },
+                    { label: '3. Architecture', text: 'Next.js 16 App Router full-stack architecture (app/ routes for skill discovery, /teach, /dashboard, /sessions, /credits, /messages) integrated with Supabase auth and SQL migrations (supabase/), plus an interactive local sandbox mode.' },
+                    { label: '4. Technology Stack', text: 'Next.js 16, React 19, TypeScript, Tailwind CSS v4, Supabase, Three.js / R3F, Framer Motion.' },
+                    { label: '5. My Individual Contribution', text: 'In the lead repository (18 commits), implemented Next.js project setup, Supabase authentication and database schema alignment, skill listing creation, booking and cancellation credit refunds, mutual skill swap logic, Google Meet link sharing, and messaging fixes. (Specific sub-module attribution across the five team members is pending confirmation.)' },
+                    { label: '6. Team Contribution', text: 'Built collaboratively as a five-member team project during the CoNSTruct 2.0 Replit hackathon across product design, marketplace workflows, credit-escrow rules, and MVP validation.' }
+                ],
+                links: [
+                    { label: 'GitHub Repository ↗', url: 'https://github.com/chandanboga28/SwapStudy', primary: true }
+                ]
+            },
+            truelens: {
+                badge: 'NST Vanguards Hackathon (Pre-NST) · Live Deployment',
+                title: 'TrueLens',
+                subtitle: 'Multi-Layer AI & Deepfake Image Authenticity Verifier',
+                blocks: [
+                    { label: '1. Problem Statement', text: 'Generative AI makes synthetic and manipulated media difficult to distinguish from authentic photographs, while single-signal detectors provide opaque scores without cryptographic provenance verification.' },
+                    { label: '2. Solution', text: 'A media authenticity analyzer accepting image uploads or URLs that combines visual AI/deepfake detection, EXIF/IPTC/XMP inspection, C2PA Content Credentials verification, plain-English Gemini explanations, and PDF report export.' },
+                    { label: '3. Architecture', text: 'React + Vite frontend (frontend 4/) paired with a Node.js/Express API (backend 3/app.js) guarded by Helmet and express-rate-limit. The forensicPipeline.js orchestrator executes metadata, C2PA, and provenance checks concurrently via Promise.allSettled (8s layer timeout) alongside Sightengine scoring and /explain Gemini synthesis.' },
+                    { label: '4. Technology Stack', text: 'React 18, Vite, Tailwind CSS, Node.js, Express, @contentauth/c2pa-node, Sharp, Google Gemini API, Sightengine API, jsPDF & html2canvas.' },
+                    { label: '5. My Individual Contribution & Note', text: 'Completed prior to joining NST for the NST Vanguards Hackathon; authored all 31 commits in chandanboga28/TrueLens—wiring Express routes, FormData upload alignment, CORS and rate-limiting, Gemini integration, frontend UI redesign, and PDF export. (Repository lacks a root README.md; any off-repo teammate work requires confirmation.)' }
+                ],
+                links: [
+                    { label: 'Live Demo ↗', url: 'https://true-lens-navy.vercel.app/', primary: true },
+                    { label: 'GitHub Repository ↗', url: 'https://github.com/chandanboga28/TrueLens', primary: false }
+                ]
+            }
+        };
+
+        const projectModal = document.getElementById('projectModal');
+        const modalCloseBtn = document.getElementById('modalCloseBtn');
+        const modalBackdrop = document.getElementById('modalBackdrop');
+        let lastFocusedTrigger = null;
+
+        function openProjectModal(projectId, triggerEl) {
+            const spec = PROJECT_SPECS[projectId];
+            if (!spec) return;
+            lastFocusedTrigger = triggerEl || document.activeElement;
+
+            document.getElementById('modalBadge').textContent = spec.badge;
+            document.getElementById('modalTitle').textContent = spec.title;
+            document.getElementById('modalSubtitle').textContent = spec.subtitle;
+
+            const bodyGrid = document.getElementById('modalBodyGrid');
+            bodyGrid.innerHTML = '';
+            spec.blocks.forEach(b => {
+                const div = document.createElement('div');
+                div.className = 'modal-spec-item';
+                const lbl = document.createElement('span');
+                lbl.className = 'modal-spec-label';
+                lbl.textContent = b.label;
+                const p = document.createElement('p');
+                p.textContent = b.text;
+                div.append(lbl, p);
+                bodyGrid.appendChild(div);
+            });
+
+            const footerLinks = document.getElementById('modalFooterLinks');
+            footerLinks.innerHTML = '';
+            spec.links.forEach(l => {
+                const a = document.createElement('a');
+                a.href = l.url;
+                a.target = '_blank';
+                a.rel = 'noopener';
+                a.className = l.primary ? 'btn-stream-primary btn-compact' : 'btn-card-link';
+                a.textContent = l.label;
+                footerLinks.appendChild(a);
+            });
+
+            projectModal.classList.remove('hidden');
+            modalCloseBtn.focus();
         }
-        renderParticles();
 
-        /* ── Bento Grid Tabs Filter ── */
-        const tabBtns = document.querySelectorAll('.tab-btn');
-        const bentoCards = document.querySelectorAll('.bento-card');
+        function closeProjectModal() {
+            projectModal.classList.add('hidden');
+            if (lastFocusedTrigger) lastFocusedTrigger.focus();
+        }
 
-        tabBtns.forEach(btn => {
+        document.querySelectorAll('[data-open-project]').forEach(btn => {
             btn.addEventListener('click', () => {
-                tabBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                const targetTab = btn.getAttribute('data-tab');
-
-                bentoCards.forEach(card => {
-                    const category = card.getAttribute('data-category');
-                    if (targetTab === 'all' || category === targetTab) {
-                        card.style.display = '';
-                        card.style.animation = 'cardFadeIn 0.4s ease forwards';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
+                openProjectModal(btn.getAttribute('data-open-project'), btn);
             });
         });
 
-        /* ── Toast Notification Helper ── */
+        modalCloseBtn.addEventListener('click', closeProjectModal);
+        modalBackdrop.addEventListener('click', closeProjectModal);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeProfileDropdown();
+                if (!projectModal.classList.contains('hidden')) {
+                    closeProjectModal();
+                }
+            }
+        });
+
+        /* ── Toast & Clipboard ── */
         const toast = document.getElementById('toast');
         const toastMsg = document.getElementById('toastMsg');
-        let toastTimeout;
+        let toastTimer;
 
-        function showToast(message) {
-            toastMsg.textContent = message;
+        function showToast(msg) {
+            toastMsg.textContent = msg;
             toast.classList.add('show');
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => {
-                toast.classList.remove('show');
-            }, 2600);
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
         }
 
-        /* ── Copy Email & Phone Actions ── */
-        const copyEmailBtn = document.getElementById('copyEmailBtn');
-        if (copyEmailBtn) {
-            copyEmailBtn.addEventListener('click', () => {
-                navigator.clipboard.writeText('chandanboga28@gmail.com').then(() => {
-                    showToast('Email copied: chandanboga28@gmail.com');
-                }).catch(() => {
-                    showToast('chandanboga28@gmail.com');
-                });
-            });
-        }
+        document.getElementById('copyEmailBtn').addEventListener('click', () => {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText('chandanboga28@gmail.com')
+                    .then(() => showToast('Email copied: chandanboga28@gmail.com'))
+                    .catch(() => showToast('Email: chandanboga28@gmail.com'));
+            } else {
+                showToast('Email: chandanboga28@gmail.com');
+            }
+        });
 
-        /* ── Contact Form Email Request Handler ── */
-        const contactForm = document.getElementById('contactForm');
-        if (contactForm) {
-            contactForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const name = document.getElementById('senderName').value.trim();
-                const email = document.getElementById('senderEmail').value.trim();
-                const subject = document.getElementById('senderSubject').value.trim();
-                const message = document.getElementById('senderMsg').value.trim();
-
-                const mailtoSubject = encodeURIComponent(`[Portfolio Request] ${subject} - from ${name}`);
-                const mailtoBody = encodeURIComponent(`Hello Chandan,\n\n${message}\n\n---\nFrom: ${name}\nEmail: ${email}`);
-                
-                window.location.href = `mailto:chandanboga28@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
-                showToast('Opening email client with your request details...');
-                contactForm.reset();
-            });
-        }
+        /* ── Contact Form ── */
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('senderName').value.trim();
+            const email = document.getElementById('senderEmail').value.trim();
+            const subject = document.getElementById('senderSubject').value.trim();
+            const message = document.getElementById('senderMsg').value.trim();
+            const mailtoSubject = encodeURIComponent(`[Portfolio Request] ${subject} - from ${name}`);
+            const mailtoBody = encodeURIComponent(`Hello Chandan,\n\n${message}\n\n---\nFrom: ${name}\nEmail: ${email}`);
+            window.location.href = `mailto:chandanboga28@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
+            showToast('Opening email client...');
+            e.target.reset();
+        });
     </script>
 </body>
+
 </html>

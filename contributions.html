@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Source Contributions | CHANDAN+ — Chandan Boga</title>
+    <meta name="description"
+        content="Open Source Contributions by Chandan Boga to S-AI-Projects/public-apis — 10 verified pull requests covering API metadata verification, redirect checking, duplicate detection, and maintenance tooling.">
+    <meta name="theme-color" content="#0B0B0F">
+
+    <!-- Google Fonts: Space Grotesk (Display) & Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="stream-theme">
+    <div class="home-app">
+
+        <!-- TOP STICKY NAVIGATION (Aligned with CHANDAN+) -->
+        <header class="top-navbar" id="topNavbar">
+            <div class="nav-inner">
+                <div class="nav-left">
+                    <a href="index.html#hero" class="brand-wordmark nav-brand" aria-label="CHANDAN Plus Home">
+                        <span class="brand-main">CHANDAN</span><span class="brand-plus">+</span>
+                    </a>
+
+                    <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+                        <a href="index.html#hero" class="nav-link">Home</a>
+                        <a href="index.html#row-projects" class="nav-link">Projects</a>
+                        <a href="contributions.html" class="nav-link active" aria-current="page">Open Source</a>
+                        <a href="index.html#row-cp" class="nav-link">CP</a>
+                        <a href="index.html#row-academics" class="nav-link">Academics</a>
+                        <a href="index.html#row-contact" class="nav-link">Contact</a>
+                    </nav>
+                </div>
+
+                <div class="nav-right">
+                    <div class="profile-menu-wrap">
+                        <button type="button" class="nav-profile-btn" id="profileMenuBtn" aria-haspopup="true"
+                            aria-expanded="false" aria-controls="profileDropdown">
+                            <span class="mini-avatar avatar-developer" id="navProfileAvatar" aria-hidden="true"></span>
+                            <span class="nav-profile-label" id="navProfileLabel">Developer</span>
+                            <svg class="caret-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </button>
+
+                        <div class="profile-dropdown hidden" id="profileDropdown" role="menu">
+                            <div class="dropdown-header">Switch Viewing Profile</div>
+                            <button type="button" class="dropdown-item" data-switch-profile="recruiter" role="menuitem">
+                                <span class="mini-dot dot-recruiter"></span>
+                                <span>Recruiter</span>
+                            </button>
+                            <button type="button" class="dropdown-item" data-switch-profile="developer" role="menuitem">
+                                <span class="mini-dot dot-developer"></span>
+                                <span>Developer</span>
+                            </button>
+                            <button type="button" class="dropdown-item" data-switch-profile="creator" role="menuitem">
+                                <span class="mini-dot dot-creator"></span>
+                                <span>Creator</span>
+                            </button>
+                            <div class="dropdown-divider"></div>
+                            <a href="index.html" class="dropdown-item dropdown-gate-btn" role="menuitem">
+                                <span>← Back to CHANDAN+ Home</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu"
+                        aria-expanded="false" aria-controls="mobileNavDrawer">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Drawer -->
+            <nav class="mobile-nav-drawer hidden" id="mobileNavDrawer" aria-label="Mobile Navigation">
+                <a href="index.html#hero" class="mobile-nav-link">Home</a>
+                <a href="index.html#row-projects" class="mobile-nav-link">Projects</a>
+                <a href="contributions.html" class="mobile-nav-link mobile-nav-accent" aria-current="page">Open Source (10 PRs)</a>
+                <a href="index.html#row-cp" class="mobile-nav-link">CP</a>
+                <a href="index.html#row-academics" class="mobile-nav-link">Academics</a>
+                <a href="index.html#row-contact" class="mobile-nav-link">Contact</a>
+            </nav>
+        </header>
+
+        <!-- CONTRIBUTIONS HERO HEADER -->
+        <section class="hero-banner contrib-hero" aria-label="Open Source Contributions Overview">
+            <div class="hero-backdrop" aria-hidden="true">
+                <div class="hero-glow hero-glow-red"></div>
+                <div class="hero-glow hero-glow-blue"></div>
+                <div class="hero-grid-pattern"></div>
+            </div>
+
+            <div class="contrib-hero-inner">
+                <div class="hero-badges-row">
+                    <span class="stream-badge-red">S&amp;AI OPEN-SOURCE PROJECT</span>
+                    <span class="profile-context-pill">10 Verified Pull Requests · All Open</span>
+                </div>
+
+                <h1 class="hero-title contrib-title">Open Source Contributions</h1>
+                <p class="hero-degree">
+                    Contributed to <a href="https://github.com/S-AI-Projects/public-apis" target="_blank" rel="noopener" class="inline-stream-link">Public APIs</a>, an open-source project, as part of an S&amp;AI project.
+                </p>
+
+                <div class="hero-cta-row">
+                    <a href="https://github.com/S-AI-Projects/public-apis" target="_blank" rel="noopener" class="btn-stream-primary">
+                        <span>View S-AI-Projects/public-apis ↗</span>
+                    </a>
+                    <a href="index.html#row-opensource" class="btn-stream-secondary">
+                        <span>← Back to Portfolio</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PR INVENTORY SECTION -->
+        <main class="contrib-main">
+            <article class="bento-card bento-sai">
+                <div class="sai-overview-banner">
+                    <div>
+                        <h2 class="sai-title">S-AI-Projects / public-apis — Pull Request Inventory</h2>
+                        <p class="sai-lead">
+                            Complete inventory of 10 pull requests submitted to <a href="https://github.com/S-AI-Projects/public-apis" target="_blank" rel="noopener" class="inline-stream-link">Public APIs</a> covering automated category checks, link/redirect validation, duplicate detection, and metadata accuracy.
+                        </p>
+                    </div>
+                    <div class="sai-summary-stats">
+                        <span class="status-pill status-purple">10 Pull Requests</span>
+                        <a href="https://github.com/S-AI-Projects/public-apis" target="_blank" rel="noopener" class="btn-card-link">
+                            <span>Repository ↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pr-inventory-grid">
+
+                    <!-- PR #61 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T021</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #61 — R02-T021: Add Currency Exchange parser</h3>
+                        <p class="pr-concise-desc">
+                            Added a Currency Exchange Markdown parser (<code>tools/course_checks/r02-t021.py</code>) with offline self-test fixtures to extract API metadata and source lines while preserving URL fragments and ignoring code blocks.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/61" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #61</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #62 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T022</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #62 — R02-T022: Add Data Validation redirect checker</h3>
+                        <p class="pr-concise-desc">
+                            Added a redirect and metadata checker (<code>tools/course_checks/r02-t022.py</code>) with offline fixtures, and corrected verified metadata for Attestwire (CORS: Yes → No) and invowerk (Auth: apiKey → No).
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/62" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #62</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #64 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T023</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #64 — R02-T023: Add Personality Duplicate Detection</h3>
+                        <p class="pr-concise-desc">
+                            Added a duplicate-detection checker (<code>tools/course_checks/r02-t023.py</code>) using exact URL matching, conservative URL normalization, source-line tracking, and offline self-test fixtures.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/64" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #64</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #65 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T024</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #65 — R02-T024: Category Consistency — Email</h3>
+                        <p class="pr-concise-desc">
+                            Added a category-consistency checker (<code>tools/course_checks/r02-t024.py</code>) verifying Email APIs (mailboxlayer, AGPC Domain Check, Atomic Mail) while handling repeated headings and excluding suite subheadings.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/65" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #65</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #66 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T025</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #66 — R02-T025: Verify Entry Metadata — Social</h3>
+                        <p class="pr-concise-desc">
+                            Added a metadata verification checker and offline test fixtures auditing Social API entries (4chan, API Direct, Ayrshare) for missing fields, invalid values, and schema mismatches.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/66" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #66</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #67 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T026</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #67 — R02-T026: Verify Entry Metadata — Development</h3>
+                        <p class="pr-concise-desc">
+                            Added <code>tools/course_checks/r02-t026.py</code> to verify Development APIs (Userstack, 24 Pull Requests, Aether Bridge), updating Userstack Auth (OAuth → apiKey) and 24 Pull Requests CORS (Yes → No).
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/67" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #67</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #68 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T027</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #68 — R02-T027: Classify Failures Correctly — Machine Learning</h3>
+                        <p class="pr-concise-desc">
+                            Added a failure-classification checker (<code>tools/course_checks/r02-t027.py</code>) covering HTTP 200/403/404/429, timeouts, DNS failures, and manual-confirmation safeguards before recommending removal.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/68" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #68</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #69 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T028</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #69 — R02-T028: Check News list formatting</h3>
+                        <p class="pr-concise-desc">
+                            Added a News formatting checker validating Markdown tables, heading hierarchy, and alphabetical order, and updated Chronicling America's HTTPS metadata (No → Yes) based on verified redirects.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/69" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #69</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #70 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T029</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #70 — R02-T029: Verify Access Requirements — Documents &amp; Productivity</h3>
+                        <p class="pr-concise-desc">
+                            Added <code>tools/course_checks/r02-t029.py</code> with 15 offline fixtures; updated Airtable (Auth: apiKey → OAuth, CORS: Unknown → Yes) and Api2Convert (CORS: Unknown → No), and documented AgentPay x402 authorization.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/70" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #70</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <!-- PR #71 -->
+                    <div class="pr-item-card">
+                        <div class="pr-item-head">
+                            <span class="pr-task-badge">R02-T030</span>
+                            <span class="pr-status-pill status-open">Open</span>
+                        </div>
+                        <h3 class="pr-item-title">PR #71 — R02-T030: Document a repeatable maintenance pass — Animals</h3>
+                        <p class="pr-concise-desc">
+                            Added a repeatable maintenance checker (<code>tools/course_checks/r02-t030.py</code>) and documentation with 10 offline fixtures and unconfirmed-evidence tracking for Axolotl, Breed Health Score, and Cat Facts.
+                        </p>
+                        <a href="https://github.com/S-AI-Projects/public-apis/pull/71" target="_blank" rel="noopener" class="pr-link-btn">
+                            <span>View PR #71</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                </div>
+            </article>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="stream-footer">
+            <span>CHANDAN+ &nbsp;·&nbsp; Open Source Contributions</span>
+            <span>Pune, India &nbsp;·&nbsp; 10 Pull Requests Verified</span>
+            <a href="index.html#hero" class="footer-oss-link">← Return to CHANDAN+ Home</a>
+        </footer>
+    </div>
+
+    <script>
+        const PROFILE_STORAGE_KEY = 'chandanPlusProfile';
+        const PROFILES = {
+            recruiter: {
+                label: 'Recruiter',
+                dotClass: 'avatar-recruiter',
+                svg: `<svg viewBox="0 0 64 64" fill="none"><rect x="12" y="22" width="40" height="28" rx="5" stroke="currentColor" stroke-width="4"/><path d="M24 22V17C24 14.8 25.8 13 28 13H36C38.2 13 40 14.8 40 17V22" stroke="currentColor" stroke-width="4"/></svg>`
+            },
+            developer: {
+                label: 'Developer',
+                dotClass: 'avatar-developer',
+                svg: `<svg viewBox="0 0 64 64" fill="none"><path d="M24 22L14 32L24 42" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 22L50 32L40 42" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+            },
+            creator: {
+                label: 'Creator',
+                dotClass: 'avatar-creator',
+                svg: `<svg viewBox="0 0 64 64" fill="none"><polygon points="24,18 48,32 24,46" fill="currentColor"/></svg>`
+            }
+        };
+
+        const navProfileAvatar = document.getElementById('navProfileAvatar');
+        const navProfileLabel = document.getElementById('navProfileLabel');
+        const profileMenuBtn = document.getElementById('profileMenuBtn');
+        const profileDropdown = document.getElementById('profileDropdown');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileNavDrawer = document.getElementById('mobileNavDrawer');
+
+        function applyProfileBadge(key) {
+            const meta = PROFILES[key] || PROFILES.developer;
+            navProfileAvatar.className = `mini-avatar ${meta.dotClass}`;
+            navProfileAvatar.innerHTML = meta.svg;
+            navProfileLabel.textContent = meta.label;
+        }
+
+        // Works directly even if sessionStorage has no selected profile
+        applyProfileBadge(sessionStorage.getItem(PROFILE_STORAGE_KEY) || 'developer');
+
+        function closeProfileDropdown() {
+            profileDropdown.classList.add('hidden');
+            profileMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+
+        profileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const isOpen = !profileDropdown.classList.contains('hidden');
+            if (isOpen) {
+                closeProfileDropdown();
+            } else {
+                profileDropdown.classList.remove('hidden');
+                profileMenuBtn.setAttribute('aria-expanded', 'true');
+            }
+        });
+
+        document.querySelectorAll('[data-switch-profile]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const chosen = btn.getAttribute('data-switch-profile');
+                sessionStorage.setItem(PROFILE_STORAGE_KEY, chosen);
+                applyProfileBadge(chosen);
+                closeProfileDropdown();
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.profile-menu-wrap')) {
+                closeProfileDropdown();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeProfileDropdown();
+        });
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileNavDrawer.classList.contains('hidden');
+            mobileNavDrawer.classList.toggle('hidden', isOpen);
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+
+        mobileNavDrawer.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNavDrawer.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+    </script>
+</body>
+
+</html>
