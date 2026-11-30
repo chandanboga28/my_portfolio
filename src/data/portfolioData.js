@@ -114,13 +114,6 @@ export const SKILL_CATEGORIES = [
           'Built the AI Court module translating natural-language rule proposals into strictly validated JSON mechanics.',
       },
       {
-        name: 'Machine Learning Catalogue Auditing',
-        evidenceLabel: 'S-AI-Projects/public-apis PR #68',
-        evidenceUrl: 'https://github.com/S-AI-Projects/public-apis/pull/68',
-        application:
-          'Created automated HTTP failure-classification checkers auditing Machine Learning APIs without false removals.',
-      },
-      {
         name: 'Multimodal Gemini Integration',
         evidenceLabel: 'TrueLens (geminiService.js)',
         evidenceUrl: 'https://github.com/chandanboga28/TrueLens/blob/main/backend%203/services/geminiService.js',
