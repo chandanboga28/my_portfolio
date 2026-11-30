@@ -1,0 +1,395 @@
+/* ══════════════════════════════════════════════════════════════════
+   ABOUT SECTION — EDITORIAL CONTINUATION
+   Reuses design tokens from src/styles/hero.css
+   ══════════════════════════════════════════════════════════════════ */
+
+.about-stage {
+  --about-scroll: 0;
+  --hairline: rgba(20, 18, 16, 0.16);
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background-color: transparent;
+  color: var(--ink-black);
+  padding: 0 clamp(20px, 4.4vw, 58px) clamp(84px, 13vh, 148px);
+}
+
+/* ── Top Horizontal Divider (Flush Against Hero Bottom Edge) ── */
+.about-rule {
+  width: 100%;
+  height: 1px;
+  background-color: var(--hairline);
+}
+
+/* ── Section Intro Row ── */
+.about-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: clamp(36px, 5.5vh, 64px);
+  margin-bottom: clamp(40px, 7.2vh, 80px);
+}
+
+.about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(9.5px, 0.78vw, 11px);
+  font-weight: 500;
+  letter-spacing: 0.17em;
+  color: var(--ink-muted);
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 620ms var(--ease-editorial) 80ms,
+    transform 620ms var(--ease-editorial) 80ms;
+}
+
+.about-geo-mark {
+  width: 56px;
+  height: 14px;
+  color: var(--ink-muted);
+  opacity: 0;
+  transform: translateX(calc(var(--about-scroll) * -10px));
+  transition: opacity 640ms var(--ease-editorial) 140ms;
+}
+
+.about-geo-mark svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.about-stage.is-visible .about-eyebrow {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-stage.is-visible .about-geo-mark {
+  opacity: 0.65;
+}
+
+/* ── Editorial Two-Column Split ── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(36px, 5.5vw, 96px);
+  align-items: start;
+}
+
+/* ── Left Column: Heading + Geo Metadata ── */
+.about-left {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(32px, 5.2vh, 60px);
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 760ms var(--ease-editorial) 150ms,
+    transform 760ms var(--ease-editorial) 150ms;
+}
+
+.about-stage.is-visible .about-left {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.55rem, 5.5vw, 5.15rem);
+  font-weight: 800;
+  line-height: 0.94;
+  letter-spacing: -0.04em;
+  color: var(--ink-black);
+}
+
+.about-heading-accent {
+  color: var(--accent-orange);
+  display: inline-block;
+  transform: translateX(calc(var(--about-scroll) * 8px));
+  transition: transform 240ms var(--ease-editorial);
+}
+
+.about-left-meta-wrap {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 18px;
+  align-items: stretch;
+  max-width: 440px;
+}
+
+.about-geo-axis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 0;
+  color: var(--ink-muted);
+}
+
+.geo-cross {
+  font-size: 12px;
+  line-height: 1;
+  color: var(--accent-orange);
+  font-weight: 600;
+}
+
+.geo-hairline {
+  width: 1px;
+  flex: 1;
+  min-height: 24px;
+  margin: 6px 0;
+  background-color: var(--hairline);
+}
+
+.geo-square {
+  width: 6px;
+  height: 6px;
+  border: 1.25px solid var(--ink-black);
+}
+
+.about-facts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-fact-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--hairline);
+  transition: border-color 220ms var(--ease-editorial);
+}
+
+.about-fact-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.about-fact-row:hover {
+  border-bottom-color: var(--accent-orange);
+}
+
+.about-fact-row dt {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--accent-orange);
+}
+
+.about-fact-row dd {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  line-height: 1.5;
+  color: var(--ink-black);
+}
+
+/* ── Right Column: Bio + Highlighted Statement ── */
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(22px, 3.2vh, 34px);
+  padding-top: clamp(4px, 0.8vh, 10px);
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 780ms var(--ease-editorial) 240ms,
+    transform 780ms var(--ease-editorial) 240ms;
+}
+
+.about-stage.is-visible .about-right {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-name-kicker {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-name-kicker::before {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background-color: var(--accent-orange);
+}
+
+.about-copy-stack {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 2.4vh, 24px);
+}
+
+.about-paragraph {
+  font-size: clamp(1rem, 1.3vw, 1.24rem);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.01em;
+  color: var(--ink-muted);
+  max-width: 56ch;
+}
+
+.about-lead {
+  font-size: clamp(1.12rem, 1.65vw, 1.52rem);
+  font-weight: 500;
+  line-height: 1.48;
+  letter-spacing: -0.018em;
+  color: var(--ink-black);
+}
+
+.about-inline-mark {
+  color: var(--ink-black);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-orange);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+/* ── Highlighted Statement Pull-Quote ── */
+.about-quote-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3px 1fr;
+  gap: 20px;
+  align-items: stretch;
+  margin-top: clamp(6px, 1vh, 14px);
+  padding: clamp(18px, 2.5vh, 26px) clamp(20px, 2.4vw, 28px);
+  background-color: var(--pill-surface);
+  border-radius: 14px;
+  transition:
+    background-color 240ms var(--ease-editorial),
+    transform 240ms var(--ease-editorial);
+}
+
+.about-quote-card:hover {
+  background-color: var(--pill-hover);
+  transform: translateY(-2px);
+}
+
+.about-quote-bar {
+  width: 3px;
+  border-radius: 999px;
+  background-color: var(--accent-orange);
+  transition: transform 240ms var(--ease-editorial);
+}
+
+.about-quote-card:hover .about-quote-bar {
+  transform: scaleY(0.9);
+}
+
+.about-quote-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  color: var(--ink-black);
+}
+
+.about-quote-accent {
+  color: var(--accent-orange);
+}
+
+.about-paragraph code {
+  font-size: 0.88em;
+  background-color: var(--pill-surface);
+  padding: 2px 6px;
+  border-radius: 5px;
+  color: var(--ink-black);
+}
+
+.about-index-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.about-index-link {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background-color: var(--pill-surface);
+  color: var(--ink-black);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-decoration: none;
+  transition: background-color 180ms var(--ease-editorial), color 180ms var(--ease-editorial);
+}
+
+.about-index-link:hover {
+  background-color: var(--ink-black);
+  color: var(--pill-surface);
+}
+
+/* ── Tablet & Mobile Responsive Rules ── */
+@media (max-width: 960px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-left {
+    gap: 28px;
+  }
+
+  .about-heading {
+    font-size: clamp(2.4rem, 9.2vw, 4rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .about-stage {
+    padding: 0 18px 72px;
+  }
+
+  .about-header-row {
+    margin-top: 28px;
+    margin-bottom: 32px;
+  }
+
+  .about-heading {
+    font-size: clamp(2.15rem, 10vw, 3.1rem);
+  }
+
+  .about-quote-card {
+    gap: 14px;
+    padding: 16px 18px;
+  }
+}
+
+/* ── Reduced Motion Support ── */
+@media (prefers-reduced-motion: reduce) {
+  .about-rule,
+  .about-eyebrow,
+  .about-geo-mark,
+  .about-left,
+  .about-right {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .about-heading-accent {
+    transform: none;
+    transition: none;
+  }
+
+  .about-quote-card,
+  .about-quote-bar,
+  .about-fact-row {
+    transition: none;
+  }
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | CHANDAN+ — Chandan Boga</title>
+    <meta name="description"
+        content="Featured engineering projects by Chandan Boga: AMENDMENT (Hacktoberfest 2026 Winner), SwapStudy (CoNSTruct 2.0 MVP), and TrueLens (Live Media Authenticity Verifier).">
+    <meta name="theme-color" content="#0B0B0F">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="stream-theme">
+    <div class="home-app">
+
+        <!-- TOP STICKY NAVIGATION -->
+        <header class="top-navbar" id="topNavbar">
+            <div class="nav-inner">
+                <div class="nav-left">
+                    <a href="index.html" class="brand-wordmark nav-brand" aria-label="CHANDAN Plus Home">
+                        <span class="brand-main">CHANDAN</span><span class="brand-plus">+</span>
+                    </a>
+
+                    <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+                        <a href="contributions.html" class="nav-link">Open Source</a>
+                        <a href="cp.html" class="nav-link">CP</a>
+                        <a href="academics.html" class="nav-link">Academics</a>
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </nav>
+                </div>
+
+                <div class="nav-right">
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu"
+                        aria-expanded="false" aria-controls="mobileNavDrawer">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Drawer -->
+            <nav class="mobile-nav-drawer hidden" id="mobileNavDrawer" aria-label="Mobile Navigation">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="projects.html" class="mobile-nav-link mobile-nav-accent" aria-current="page">Projects</a>
+                <a href="contributions.html" class="mobile-nav-link">Open Source</a>
+                <a href="cp.html" class="mobile-nav-link">CP</a>
+                <a href="academics.html" class="mobile-nav-link">Academics</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+            </nav>
+        </header>
+
+        <!-- PROJECTS CATALOGUE -->
+        <main class="page-main">
+
+            <!-- CINEMATIC FULL-WIDTH FEATURED PROJECT HERO: AMENDMENT -->
+            <section class="featured-cinema-banner" aria-label="Featured Project AMENDMENT">
+                <div class="cinema-copy">
+                    <div class="hero-badges-row">
+                        <span class="stream-badge-red">FEATURED PROJECT</span>
+                        <span class="poster-award-tag">🏆 Hacktoberfest 2026 Winner · 1st Place</span>
+                        <span class="thumb-pill pill-dark">Under Improvement · Not Publicly Deployed</span>
+                    </div>
+
+                    <h1 class="cinema-title">AMENDMENT</h1>
+                    <p class="cinema-synopsis">
+                        A self-modifying strategic board game where players propose new game laws in plain English during active matches. An AI "Court" powered by Google Gemma compiles proposals into structured JSON rules validated by a deterministic FastAPI engine.
+                    </p>
+
+                    <div class="featured-tags-row">
+                        <span class="tag-pill">Python</span>
+                        <span class="tag-pill">FastAPI</span>
+                        <span class="tag-pill">Pydantic &amp; JSON Schema</span>
+                        <span class="tag-pill">Google Gemma / Ollama</span>
+                        <span class="tag-pill">React 19</span>
+                        <span class="tag-pill">TypeScript</span>
+                    </div>
+
+                    <div class="hero-cta-row">
+                        <button type="button" class="btn-stream-primary" data-open-project="amendment">
+                            <span>More Info</span>
+                        </button>
+                        <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT" target="_blank" rel="noopener"
+                            class="btn-stream-secondary">
+                            <span>GitHub ↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="cinema-artwork" aria-hidden="true">
+                    <div class="hero-grid-pattern"></div>
+                    <div class="cinema-art-emblem">♟️</div>
+                    <span class="cinema-art-caption">Deterministic Engine + Gemma Court</span>
+                </div>
+            </section>
+
+            <!-- CATALOGUE GRID: 1. AMENDMENT, 2. SwapStudy, 3. TrueLens -->
+            <section class="content-row" aria-labelledby="catalogueTitle">
+                <div class="row-header">
+                    <div class="row-title-group">
+                        <h2 class="row-title" id="catalogueTitle">Projects Catalogue</h2>
+                        <span class="profile-context-pill">Click "More Info" on any poster for the full 8-part engineering story</span>
+                    </div>
+                </div>
+
+                <div class="catalogue-grid">
+
+                    <!-- 1. AMENDMENT -->
+                    <article class="catalogue-poster-card">
+                        <div class="card-landscape-thumb poster-amendment">
+                            <div class="thumb-overlay-top">
+                                <span class="thumb-index">#01</span>
+                                <span class="thumb-pill pill-red">Hacktoberfest 2026 Winner</span>
+                            </div>
+                            <div class="thumb-center-brand">
+                                <span class="thumb-icon" aria-hidden="true">♟️</span>
+                                <span class="thumb-name">AMENDMENT</span>
+                            </div>
+                            <div class="thumb-overlay-bottom">
+                                <span>Under Improvement · Not Publicly Deployed</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">AMENDMENT — Self-Modifying Board Game</h3>
+                            <p class="card-desc">
+                                Award-winning team project translating plain-English rule proposals into validated board-game mechanics via a Gemma Court and FastAPI engine (34 of 44 repository commits by Chandan).
+                            </p>
+                            <div class="card-tags">
+                                <span class="tag-pill">Python</span>
+                                <span class="tag-pill">FastAPI</span>
+                                <span class="tag-pill">Google Gemma</span>
+                                <span class="tag-pill">React &amp; TS</span>
+                            </div>
+                            <div class="card-footer-actions">
+                                <button type="button" class="btn-card-info" data-open-project="amendment">More Info</button>
+                                <a href="https://github.com/sarveshchawan1000-gif/AMENDMENT" target="_blank"
+                                    rel="noopener" class="btn-card-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. SwapStudy (Uses actual repository image asset) -->
+                    <article class="catalogue-poster-card">
+                        <div class="card-landscape-thumb poster-swapstudy-photo">
+                            <img src="https://raw.githubusercontent.com/chandanboga28/SwapStudy/main/public/intro/campus-study.jpg"
+                                alt="SwapStudy peer-to-peer student learning artwork" class="poster-bg-img" loading="lazy">
+                            <div class="poster-fg-content">
+                                <div class="thumb-overlay-top">
+                                    <span class="thumb-index">#02</span>
+                                    <span class="thumb-pill pill-purple">CoNSTruct 2.0 Hackathon</span>
+                                </div>
+                                <div class="thumb-center-brand">
+                                    <span class="thumb-icon" aria-hidden="true">🎓</span>
+                                    <span class="thumb-name">SwapStudy</span>
+                                </div>
+                                <div class="thumb-overlay-bottom">
+                                    <span>MVP Stage · 5-Member Team · Not Deployed</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">SwapStudy — Student Skill-Sharing Platform</h3>
+                            <p class="card-desc">
+                                Five-member team MVP built during CoNSTruct 2.0 (Replit hackathon) enabling peer-to-peer skill exchange through escrow-backed learning credits and Supabase persistence.
+                            </p>
+                            <div class="card-tags">
+                                <span class="tag-pill">Next.js 16</span>
+                                <span class="tag-pill">React 19</span>
+                                <span class="tag-pill">TypeScript</span>
+                                <span class="tag-pill">Supabase</span>
+                            </div>
+                            <div class="card-footer-actions">
+                                <button type="button" class="btn-card-info" data-open-project="swapstudy">More Info</button>
+                                <a href="https://github.com/chandanboga28/SwapStudy" target="_blank" rel="noopener"
+                                    class="btn-card-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. TrueLens (Uses actual SVG lens emblem from TrueLens repo) -->
+                    <article class="catalogue-poster-card">
+                        <div class="card-landscape-thumb poster-truelens">
+                            <div class="thumb-overlay-top">
+                                <span class="thumb-index">#03</span>
+                                <span class="thumb-pill pill-blue">NST Vanguards (Pre-NST)</span>
+                            </div>
+                            <div class="thumb-center-brand">
+                                <svg class="truelens-svg-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="tlGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                                            <stop offset="0%" stop-color="#5b6ef5" />
+                                            <stop offset="50%" stop-color="#8b5cf6" />
+                                            <stop offset="100%" stop-color="#22d3ee" />
+                                        </linearGradient>
+                                    </defs>
+                                    <circle cx="16" cy="16" r="14" stroke="url(#tlGrad)" stroke-width="2.2" />
+                                    <circle cx="16" cy="16" r="8.5" stroke="url(#tlGrad)" stroke-width="1.6" stroke-dasharray="3 4" />
+                                    <circle cx="16" cy="16" r="3.2" fill="url(#tlGrad)" />
+                                </svg>
+                                <span class="thumb-name">TrueLens</span>
+                            </div>
+                            <div class="thumb-overlay-bottom">
+                                <span>Live Deployment · Multi-Layer Forensics</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">TrueLens — Media Authenticity Verifier</h3>
+                            <p class="card-desc">
+                                Parallel forensic pipeline analyzing EXIF/IPTC/XMP metadata, C2PA provenance, Sightengine AI detection, and Gemini plain-English verdicts with PDF report export (31 commits).
+                            </p>
+                            <div class="card-tags">
+                                <span class="tag-pill">React &amp; Vite</span>
+                                <span class="tag-pill">Node &amp; Express</span>
+                                <span class="tag-pill">C2PA</span>
+                                <span class="tag-pill">Gemini API</span>
+                            </div>
+                            <div class="card-footer-actions">
+                                <button type="button" class="btn-card-info" data-open-project="truelens">More Info</button>
+                                <a href="https://true-lens-navy.vercel.app/" target="_blank" rel="noopener"
+                                    class="btn-card-link btn-live-link">Live Demo ↗</a>
+                                <a href="https://github.com/chandanboga28/TrueLens" target="_blank" rel="noopener"
+                                    class="btn-card-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+        </main>
+
+        <footer class="stream-footer">
+            <span>CHANDAN+ &nbsp;·&nbsp; Projects Catalogue</span>
+            <span>Pune, India &nbsp;·&nbsp; 3 Featured Builds</span>
+            <a href="index.html" class="footer-oss-link">← Return to CHANDAN+ Home</a>
+        </footer>
+    </div>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <div id="projectModal" class="detail-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-card">
+            <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close project details">✕</button>
+            <div class="modal-header-banner" id="modalBanner">
+                <span class="thumb-pill pill-red" id="modalBadge"></span>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-subtitle" id="modalSubtitle"></p>
+            </div>
+            <div class="modal-body-grid" id="modalBodyGrid"></div>
+            <div class="modal-footer-links" id="modalFooterLinks"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="stream-toast" role="status" aria-live="polite">
+        <span id="toastMsg">Switched profile</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
