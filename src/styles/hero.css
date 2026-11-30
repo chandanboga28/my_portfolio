@@ -53,9 +53,26 @@ body {
   isolation: isolate;
 }
 
-.dot-grid-canvas {
-  position: fixed;
+.portfolio-canvas::before {
+  content: '';
+  position: absolute;
   inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(
+    circle,
+    rgba(20, 18, 16, 0.11) 1.35px,
+    transparent 1.65px
+  );
+  background-size: 28px 28px;
+  background-position: 14px 14px;
+}
+
+.hero-dot-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: 0;
   pointer-events: none;
   display: block;
@@ -69,7 +86,7 @@ body {
   width: 100%;
   height: 100svh;
   min-height: 600px;
-  background-color: transparent;
+  background-color: var(--bg-beige);
   padding: clamp(20px, 3.6vh, 38px) clamp(20px, 4.4vw, 58px) clamp(26px, 4.8vh, 48px);
   display: flex;
   flex-direction: column;
@@ -77,8 +94,8 @@ body {
   overflow: hidden;
 }
 
-/* Soft focal fade so dots remain ultra-subtle behind portrait & CHANDAN */
-.hero-stage::before {
+/* Soft focal fade painted over Hero canvas dots (z:0) and behind portrait & CHANDAN (z:1+) */
+.hero-stage::after {
   content: '';
   position: absolute;
   inset: 0;

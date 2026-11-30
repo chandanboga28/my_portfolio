@@ -2,7 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 
 const ABOUT_META = [
   { label: 'LOCATION', value: 'PUNE, INDIA' },
-  { label: 'DEGREE & YEAR', value: 'B.TECH CSE · YEAR 1 · NEWTON SCHOOL OF TECHNOLOGY, PUNE' },
+  { label: 'DEGREE & YEAR', value: 'B.TECH CSE (AI & ML) · YEAR 1 · NEWTON SCHOOL OF TECHNOLOGY, PUNE' },
+];
+
+const JOURNEY_STOPS = [
+  { stage: 'NURSERY – CLASS 10', place: 'Godavarikhani, Telangana', current: false },
+  { stage: 'CLASS 11 & 12', place: 'Hyderabad, Telangana', current: false },
+  { stage: 'B.TECH CSE (AI & ML)', place: 'Pune, Maharashtra', current: true },
 ];
 
 const QUICK_SECTIONS = [
@@ -114,6 +120,24 @@ export default function About() {
                 </div>
               ))}
             </dl>
+          </div>
+
+          <div className="about-journey-block">
+            <p className="about-journey-heading">JOURNEY · CHILDHOOD TO PRESENT</p>
+            <ol className="about-journey-list" aria-label="Educational journey timeline">
+              {JOURNEY_STOPS.map((stop) => (
+                <li
+                  key={stop.stage}
+                  className={`about-journey-item${stop.current ? ' is-current' : ''}`}
+                >
+                  <span className="journey-node" aria-hidden="true" />
+                  <div className="journey-copy">
+                    <span className="journey-stage">{stop.stage}</span>
+                    <span className="journey-place">{stop.place}</span>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
 

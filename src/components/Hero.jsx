@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import MagneticDotGrid from './MagneticDotGrid.jsx';
 import PillNav from './PillNav.jsx';
 import portraitImg from '../assets/chandan-hero.webp';
 
@@ -55,6 +56,7 @@ export default function Hero() {
       className="hero-stage"
       aria-label="Chandan Boga — Portfolio Hero"
     >
+      <MagneticDotGrid />
       <PillNav />
 
       {/* Studio portrait cutout layered between filled (z:1) and outlined (z:3) wordmark */}

@@ -188,6 +188,102 @@
   color: var(--ink-black);
 }
 
+/* ── Left Column: Childhood-to-Present Journey Timeline ── */
+.about-journey-block {
+  max-width: 440px;
+  padding-top: 18px;
+  border-top: 1px solid var(--hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.about-journey-heading {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--accent-orange);
+}
+
+.about-journey-list {
+  position: relative;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-left: 24px;
+}
+
+.about-journey-list::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 7px;
+  bottom: 7px;
+  width: 1px;
+  background-color: var(--hairline);
+}
+
+.about-journey-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(20, 18, 16, 0.08);
+  transition: border-color 200ms var(--ease-editorial);
+}
+
+.about-journey-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.about-journey-item:hover {
+  border-bottom-color: var(--accent-orange);
+}
+
+.journey-node {
+  position: absolute;
+  left: -23px;
+  top: 4px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--bg-beige);
+  border: 1.5px solid var(--ink-black);
+  transition: background-color 200ms var(--ease-editorial), border-color 200ms var(--ease-editorial);
+}
+
+.about-journey-item.is-current .journey-node,
+.about-journey-item:hover .journey-node {
+  background-color: var(--accent-orange);
+  border-color: var(--accent-orange);
+}
+
+.journey-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.journey-stage {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--ink-black);
+}
+
+.journey-place {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.about-journey-item.is-current .journey-place {
+  color: var(--accent-orange);
+  font-weight: 600;
+}
+
 /* ── Right Column: Bio + Highlighted Statement ── */
 .about-right {
   display: flex;
@@ -389,7 +485,9 @@
 
   .about-quote-card,
   .about-quote-bar,
-  .about-fact-row {
+  .about-fact-row,
+  .about-journey-item,
+  .journey-node {
     transition: none;
   }
 }
